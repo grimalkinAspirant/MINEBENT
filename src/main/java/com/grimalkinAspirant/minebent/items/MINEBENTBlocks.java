@@ -1,12 +1,29 @@
 package com.grimalkinAspirant.minebent.items;
 
+import com.mraof.minestuck.Minestuck;
 import com.mraof.minestuck.block.*;
+import com.mraof.minestuck.block.plant.AspectSaplingBlock;
+import com.mraof.minestuck.block.plant.FlammableLeavesBlock;
+import com.mraof.minestuck.block.plant.FlammableLogBlock;
+import com.mraof.minestuck.block.plant.StrippableFlammableLogBlock;
+import com.mraof.minestuck.item.MSItems;
+import com.mraof.minestuck.world.gen.feature.MSCFeatures;
+import net.minecraft.core.BlockPos;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.world.item.*;
+import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.grower.TreeGrower;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.neoforge.registries.DeferredBlock;
+import net.neoforged.neoforge.registries.DeferredItem;
+
+import java.util.Optional;
 
 import static com.grimalkinAspirant.minebent.MINEBENT.BLOCKS;
 import static net.minecraft.world.level.block.state.BlockBehaviour.Properties.ofFullCopy;
@@ -104,6 +121,8 @@ public class MINEBENTBlocks {
     public static final DeferredBlock<SlabBlock> BROODSTONE_BRICK_SLAB = BLOCKS.register("broodstone_brick_slab", () -> new SlabBlock(ofFullCopy(BROODSTONE_BRICKS.get())));
     public static final DeferredBlock<WallBlock> BROODSTONE_BRICK_WALL = BLOCKS.register("broodstone_brick_wall", () -> new WallBlock(ofFullCopy(BROODSTONE_BRICKS.get())));
 
+
+
     // Ores
     public static final DeferredBlock<Block> TROLLSTONE_COAL_ORE = BLOCKS.registerSimpleBlock("trollstone_coal_ore", BlockBehaviour.Properties.of().mapColor(MapColor.STONE));
     public static final DeferredBlock<Block> TROLLSTONE_COPPER_ORE = BLOCKS.registerSimpleBlock("trollstone_copper_ore", BlockBehaviour.Properties.of().mapColor(MapColor.STONE));
@@ -193,4 +212,9 @@ public class MINEBENTBlocks {
     public static final DeferredBlock<Block> BLUE_STONE_BRICK_TURTLE = BLOCKS.register("blue_stone_brick_turtle", () -> new HieroglyphBlock(ofFullCopy(BLUE_STONE_BRICKS.get())));
     public static final DeferredBlock<Block> STEEP_BLUE_STONE_BRICK_STAIRS_BASE = BLOCKS.register("steep_blue_stone_brick_stairs_base", () -> new CustomShapeBlock(ofFullCopy(BLUE_STONE.get()), MSBlockShapes.STEEP_STAIRS_BASE));
     public static final DeferredBlock<Block> STEEP_BLUE_STONE_BRICK_STAIRS_TOP = BLOCKS.register("steep_blue_stone_brick_stairs_top", () -> new CustomShapeBlock(ofFullCopy(BLUE_STONE.get()), MSBlockShapes.STEEP_STAIRS_TOP));
+
+    protected static boolean never(BlockState state, BlockGetter level, BlockPos pos)
+    {
+        return false;
+    }
 }

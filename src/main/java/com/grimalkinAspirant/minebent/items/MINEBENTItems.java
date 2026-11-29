@@ -48,31 +48,31 @@ public class MINEBENTItems {
     public static final DeferredItem<Item> TROLL_HORN = ITEMS.register("troll_horn",
             () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> CANDY_BLOOD = ITEMS.register("candy_blood",
-            () -> new Item(new Item.Properties()));
+            () -> new Item(new Item.Properties().stacksTo(16)));
     public static final DeferredItem<Item> RUST_BLOOD = ITEMS.register("rust_blood",
-            () -> new Item(new Item.Properties()));
+            () -> new Item(new Item.Properties().stacksTo(16)));
     public static final DeferredItem<Item> BRONZE_BLOOD = ITEMS.register("bronze_blood",
-            () -> new Item(new Item.Properties()));
+            () -> new Item(new Item.Properties().stacksTo(16)));
     public static final DeferredItem<Item> GOLD_BLOOD = ITEMS.register("gold_blood",
-            () -> new Item(new Item.Properties()));
+            () -> new Item(new Item.Properties().stacksTo(16)));
     public static final DeferredItem<Item> LIME_BLOOD = ITEMS.register("lime_blood",
-            () -> new Item(new Item.Properties()));
+            () -> new Item(new Item.Properties().stacksTo(16)));
     public static final DeferredItem<Item> OLIVE_BLOOD = ITEMS.register("olive_blood",
-            () -> new Item(new Item.Properties()));
+            () -> new Item(new Item.Properties().stacksTo(16)));
     public static final DeferredItem<Item> JADE_BLOOD = ITEMS.register("jade_blood",
-            () -> new Item(new Item.Properties()));
+            () -> new Item(new Item.Properties().stacksTo(16)));
     public static final DeferredItem<Item> TEAL_BLOOD = ITEMS.register("teal_blood",
-            () -> new Item(new Item.Properties()));
+            () -> new Item(new Item.Properties().stacksTo(16)));
     public static final DeferredItem<Item> BLUE_BLOOD = ITEMS.register("blue_blood",
-            () -> new Item(new Item.Properties()));
+            () -> new Item(new Item.Properties().stacksTo(16)));
     public static final DeferredItem<Item> INDIGO_BLOOD = ITEMS.register("indigo_blood",
-            () -> new Item(new Item.Properties()));
+            () -> new Item(new Item.Properties().stacksTo(16)));
     public static final DeferredItem<Item> PURPLE_BLOOD = ITEMS.register("purple_blood",
-            () -> new Item(new Item.Properties()));
+            () -> new Item(new Item.Properties().stacksTo(16)));
     public static final DeferredItem<Item> VIOLET_BLOOD = ITEMS.register("violet_blood",
-            () -> new Item(new Item.Properties()));
+            () -> new Item(new Item.Properties().stacksTo(16)));
     public static final DeferredItem<Item> FUCHSIA_BLOOD = ITEMS.register("fuchsia_blood",
-            () -> new Item(new Item.Properties()));
+            () -> new Item(new Item.Properties().stacksTo(16)));
     // Food
     public static final DeferredItem<Item> SMALL_GRUB = ITEMS.register("small_grub",
             () -> new Item(new Item.Properties().food(MINEBENTItems.SMALL_GRUB_PROP)));

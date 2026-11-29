@@ -23,6 +23,8 @@ public class MINEBENTCreativeModeTabs {
                     .icon(() -> new ItemStack(MINEBENTItems.TROLLLOGO_FAKEITEM.get()))
                     .title(Component.translatable("MINEBENT"))
                     .displayItems((itemDisplayParameters, output) -> {
+                        output.accept(MINEBENTItems.SGRUB_CODE);
+                        output.accept(MINEBENTItems.COMPLETED_SGRUB_CODE);
                         output.accept(MINEBENTItems.CHERUB_KEY);
                         output.accept(MINEBENTItems.CHERUB_PORTAL);
 

@@ -1,6 +1,8 @@
 package com.grimalkinAspirant.minebent.data;
 
 import com.grimalkinAspirant.minebent.MINEBENT;
+import static com.grimalkinAspirant.minebent.items.MINEBENTBlocks.*;
+
 import com.grimalkinAspirant.minebent.items.MINEBENTBlocks;
 import com.grimalkinAspirant.minebent.items.MINEBENTItems;
 import com.mraof.minestuck.block.MSBlocks;
@@ -32,147 +34,147 @@ public class BENTBlockstateProvider extends BlockStateProvider {
     protected void registerStatesAndModels()
     {
 
-        simpleBlock(MINEBENTBlocks.RUBY_BLOCK.get());
-        simpleBlock(MINEBENTBlocks.FELTSTONE.get());
-//      simpleBlock(MINEBENTBlocks.CARNIVAL_GROUND.get());
+        simpleBlock(RUBY_BLOCK.get());
+        simpleBlock(FELTSTONE.get());
+//      simpleBlock(CARNIVAL_GROUND.get());
 
-        simpleBlock(MINEBENTBlocks.COBBLED_TROLLSTONE.get());
-        stairsWithItem(MINEBENTBlocks.COBBLED_TROLLSTONE_STAIRS, MINEBENTBlocks.COBBLED_TROLLSTONE);
-        slabWithItem(MINEBENTBlocks.COBBLED_TROLLSTONE_SLAB, MINEBENTBlocks.COBBLED_TROLLSTONE);
-        wallWithItem(MINEBENTBlocks.COBBLED_TROLLSTONE_WALL, MINEBENTBlocks.COBBLED_TROLLSTONE);
+        simpleBlock(COBBLED_TROLLSTONE.get());
+        stairsWithItem(COBBLED_TROLLSTONE_STAIRS, COBBLED_TROLLSTONE);
+        slabWithItem(COBBLED_TROLLSTONE_SLAB, COBBLED_TROLLSTONE);
+        wallWithItem(COBBLED_TROLLSTONE_WALL, COBBLED_TROLLSTONE);
 
-        simpleBlock(MINEBENTBlocks.TROLLSTONE.get());
-        stairsWithItem(MINEBENTBlocks.TROLLSTONE_STAIRS, MINEBENTBlocks.TROLLSTONE);
-        slabWithItem(MINEBENTBlocks.TROLLSTONE_SLAB, MINEBENTBlocks.TROLLSTONE);
-        buttonWithItem(MINEBENTBlocks.TROLLSTONE_BUTTON, MINEBENTBlocks.TROLLSTONE);
-        pressurePlateWithItem(MINEBENTBlocks.TROLLSTONE_PRESSURE_PLATE, MINEBENTBlocks.TROLLSTONE);
+        simpleBlock(TROLLSTONE.get());
+        stairsWithItem(TROLLSTONE_STAIRS, TROLLSTONE);
+        slabWithItem(TROLLSTONE_SLAB, TROLLSTONE);
+        buttonWithItem(TROLLSTONE_BUTTON, TROLLSTONE);
+        pressurePlateWithItem(TROLLSTONE_PRESSURE_PLATE, TROLLSTONE);
 
-        simpleBlock(MINEBENTBlocks.TROLLSTONE_BRICKS.get());
-        stairsWithItem(MINEBENTBlocks.TROLLSTONE_BRICK_STAIRS, MINEBENTBlocks.TROLLSTONE_BRICKS);
-        slabWithItem(MINEBENTBlocks.TROLLSTONE_BRICK_SLAB, MINEBENTBlocks.TROLLSTONE_BRICKS);
-        wallWithItem(MINEBENTBlocks.TROLLSTONE_BRICK_WALL, MINEBENTBlocks.TROLLSTONE_BRICKS);
+        simpleBlock(TROLLSTONE_BRICKS.get());
+        stairsWithItem(TROLLSTONE_BRICK_STAIRS, TROLLSTONE_BRICKS);
+        slabWithItem(TROLLSTONE_BRICK_SLAB, TROLLSTONE_BRICKS);
+        wallWithItem(TROLLSTONE_BRICK_WALL, TROLLSTONE_BRICKS);
 
-        simpleBlock(MINEBENTBlocks.CRACKED_TROLLSTONE_BRICKS.get());
-        simpleBlock(MINEBENTBlocks.CHISELED_TROLLSTONE_BRICKS.get());
-        simpleBlock(MINEBENTBlocks.MOSSY_COBBLED_TROLLSTONE.get());
-        simpleBlock(MINEBENTBlocks.MOSSY_TROLLSTONE_BRICKS.get());
+        simpleBlock(CRACKED_TROLLSTONE_BRICKS.get());
+        simpleBlock(CHISELED_TROLLSTONE_BRICKS.get());
+        simpleBlock(MOSSY_COBBLED_TROLLSTONE.get());
+        simpleBlock(MOSSY_TROLLSTONE_BRICKS.get());
 
-        logBlock(MINEBENTBlocks.TROLLSLATE.get());
-        stairsWithItem(MINEBENTBlocks.TROLLSLATE_STAIRS, MINEBENTBlocks.TROLLSLATE);
-        slabWithItem(MINEBENTBlocks.TROLLSLATE_SLAB, MINEBENTBlocks.TROLLSLATE);
-        buttonWithItem(MINEBENTBlocks.TROLLSLATE_BUTTON, MINEBENTBlocks.TROLLSLATE);
-        pressurePlateWithItem(MINEBENTBlocks.TROLLSLATE_PRESSURE_PLATE, MINEBENTBlocks.TROLLSLATE);
+        logBlock(TROLLSLATE.get());
+        stairsWithItem(TROLLSLATE_STAIRS, TROLLSLATE);
+        slabWithItem(TROLLSLATE_SLAB, TROLLSLATE);
+        buttonWithItem(TROLLSLATE_BUTTON, TROLLSLATE);
+        pressurePlateWithItem(TROLLSLATE_PRESSURE_PLATE, TROLLSLATE);
 
-        simpleBlock(MINEBENTBlocks.POLISHED_TROLLSLATE.get());
-        stairsWithItem(MINEBENTBlocks.POLISHED_TROLLSLATE_STAIRS, MINEBENTBlocks.POLISHED_TROLLSLATE);
-        slabWithItem(MINEBENTBlocks.POLISHED_TROLLSLATE_SLAB, MINEBENTBlocks.POLISHED_TROLLSLATE);
-        wallWithItem(MINEBENTBlocks.POLISHED_TROLLSLATE_WALL, MINEBENTBlocks.POLISHED_TROLLSLATE);
+        simpleBlock(POLISHED_TROLLSLATE.get());
+        stairsWithItem(POLISHED_TROLLSLATE_STAIRS, POLISHED_TROLLSLATE);
+        slabWithItem(POLISHED_TROLLSLATE_SLAB, POLISHED_TROLLSLATE);
+        wallWithItem(POLISHED_TROLLSLATE_WALL, POLISHED_TROLLSLATE);
 
-        simpleBlock(MINEBENTBlocks.COBBLED_TROLLSLATE.get());
-        stairsWithItem(MINEBENTBlocks.COBBLED_TROLLSLATE_STAIRS, MINEBENTBlocks.COBBLED_TROLLSLATE);
-        slabWithItem(MINEBENTBlocks.COBBLED_TROLLSLATE_SLAB, MINEBENTBlocks.COBBLED_TROLLSLATE);
-        wallWithItem(MINEBENTBlocks.COBBLED_TROLLSLATE_WALL, MINEBENTBlocks.COBBLED_TROLLSLATE);
+        simpleBlock(COBBLED_TROLLSLATE.get());
+        stairsWithItem(COBBLED_TROLLSLATE_STAIRS, COBBLED_TROLLSLATE);
+        slabWithItem(COBBLED_TROLLSLATE_SLAB, COBBLED_TROLLSLATE);
+        wallWithItem(COBBLED_TROLLSLATE_WALL, COBBLED_TROLLSLATE);
 
-        simpleBlock(MINEBENTBlocks.TROLLSLATE_BRICKS.get());
-        stairsWithItem(MINEBENTBlocks.TROLLSLATE_BRICK_STAIRS, MINEBENTBlocks.TROLLSLATE_BRICKS);
-        slabWithItem(MINEBENTBlocks.TROLLSLATE_BRICK_SLAB, MINEBENTBlocks.TROLLSLATE_BRICKS);
-        wallWithItem(MINEBENTBlocks.TROLLSLATE_BRICK_WALL, MINEBENTBlocks.TROLLSLATE_BRICKS);
+        simpleBlock(TROLLSLATE_BRICKS.get());
+        stairsWithItem(TROLLSLATE_BRICK_STAIRS, TROLLSLATE_BRICKS);
+        slabWithItem(TROLLSLATE_BRICK_SLAB, TROLLSLATE_BRICKS);
+        wallWithItem(TROLLSLATE_BRICK_WALL, TROLLSLATE_BRICKS);
 
-        simpleBlock(MINEBENTBlocks.TROLLSLATE_TILES.get());
-        stairsWithItem(MINEBENTBlocks.TROLLSLATE_TILE_STAIRS, MINEBENTBlocks.TROLLSLATE_TILES);
-        slabWithItem(MINEBENTBlocks.TROLLSLATE_TILE_SLAB, MINEBENTBlocks.TROLLSLATE_TILES);
-        wallWithItem(MINEBENTBlocks.TROLLSLATE_TILE_WALL, MINEBENTBlocks.TROLLSLATE_TILES);
+        simpleBlock(TROLLSLATE_TILES.get());
+        stairsWithItem(TROLLSLATE_TILE_STAIRS, TROLLSLATE_TILES);
+        slabWithItem(TROLLSLATE_TILE_SLAB, TROLLSLATE_TILES);
+        wallWithItem(TROLLSLATE_TILE_WALL, TROLLSLATE_TILES);
 
-        simpleBlock(MINEBENTBlocks.CRACKED_TROLLSLATE_BRICKS.get());
-        simpleBlock(MINEBENTBlocks.CRACKED_TROLLSLATE_TILES.get());
-        simpleBlock(MINEBENTBlocks.CHISELED_TROLLSLATE.get());
+        simpleBlock(CRACKED_TROLLSLATE_BRICKS.get());
+        simpleBlock(CRACKED_TROLLSLATE_TILES.get());
+        simpleBlock(CHISELED_TROLLSLATE.get());
 
-        simpleBlock(MINEBENTBlocks.BROODSTONE.get());
-        stairsWithItem(MINEBENTBlocks.BROODSTONE_STAIRS, MINEBENTBlocks.BROODSTONE);
-        slabWithItem(MINEBENTBlocks.BROODSTONE_SLAB, MINEBENTBlocks.BROODSTONE);
-        wallWithItem(MINEBENTBlocks.BROODSTONE_WALL, MINEBENTBlocks.BROODSTONE);
+        simpleBlock(BROODSTONE.get());
+        stairsWithItem(BROODSTONE_STAIRS, BROODSTONE);
+        slabWithItem(BROODSTONE_SLAB, BROODSTONE);
+        wallWithItem(BROODSTONE_WALL, BROODSTONE);
 
-        simpleBlock(MINEBENTBlocks.BROODSTONE_BRICKS.get());
-        stairsWithItem(MINEBENTBlocks.BROODSTONE_BRICK_STAIRS, MINEBENTBlocks.BROODSTONE_BRICKS);
-        slabWithItem(MINEBENTBlocks.BROODSTONE_BRICK_SLAB, MINEBENTBlocks.BROODSTONE_BRICKS);
-        wallWithItem(MINEBENTBlocks.BROODSTONE_BRICK_WALL, MINEBENTBlocks.BROODSTONE_BRICKS);
+        simpleBlock(BROODSTONE_BRICKS.get());
+        stairsWithItem(BROODSTONE_BRICK_STAIRS, BROODSTONE_BRICKS);
+        slabWithItem(BROODSTONE_BRICK_SLAB, BROODSTONE_BRICKS);
+        wallWithItem(BROODSTONE_BRICK_WALL, BROODSTONE_BRICKS);
 
-        simpleBlock(MINEBENTBlocks.FLUSHDESITE.get());
-        stairsWithItem(MINEBENTBlocks.FLUSHDESITE_STAIRS, MINEBENTBlocks.FLUSHDESITE);
-        slabWithItem(MINEBENTBlocks.FLUSHDESITE_SLAB, MINEBENTBlocks.FLUSHDESITE);
-        wallWithItem(MINEBENTBlocks.FLUSHDESITE_WALL, MINEBENTBlocks.FLUSHDESITE);
+        simpleBlock(FLUSHDESITE.get());
+        stairsWithItem(FLUSHDESITE_STAIRS, FLUSHDESITE);
+        slabWithItem(FLUSHDESITE_SLAB, FLUSHDESITE);
+        wallWithItem(FLUSHDESITE_WALL, FLUSHDESITE);
 
-        simpleBlock(MINEBENTBlocks.POLISHED_FLUSHDESITE.get());
-        stairsWithItem(MINEBENTBlocks.POLISHED_FLUSHDESITE_STAIRS, MINEBENTBlocks.POLISHED_FLUSHDESITE);
-        slabWithItem(MINEBENTBlocks.POLISHED_FLUSHDESITE_SLAB, MINEBENTBlocks.POLISHED_FLUSHDESITE);
+        simpleBlock(POLISHED_FLUSHDESITE.get());
+        stairsWithItem(POLISHED_FLUSHDESITE_STAIRS, POLISHED_FLUSHDESITE);
+        slabWithItem(POLISHED_FLUSHDESITE_SLAB, POLISHED_FLUSHDESITE);
 
-        simpleBlock(MINEBENTBlocks.PALEORITE.get());
-        stairsWithItem(MINEBENTBlocks.PALEORITE_STAIRS, MINEBENTBlocks.PALEORITE);
-        slabWithItem(MINEBENTBlocks.PALEORITE_SLAB, MINEBENTBlocks.PALEORITE);
-        wallWithItem(MINEBENTBlocks.PALEORITE_WALL, MINEBENTBlocks.PALEORITE);
+        simpleBlock(PALEORITE.get());
+        stairsWithItem(PALEORITE_STAIRS, PALEORITE);
+        slabWithItem(PALEORITE_SLAB, PALEORITE);
+        wallWithItem(PALEORITE_WALL, PALEORITE);
 
-        simpleBlock(MINEBENTBlocks.POLISHED_PALEORITE.get());
-        stairsWithItem(MINEBENTBlocks.POLISHED_PALEORITE_STAIRS, MINEBENTBlocks.POLISHED_PALEORITE);
-        slabWithItem(MINEBENTBlocks.POLISHED_PALEORITE_SLAB, MINEBENTBlocks.POLISHED_PALEORITE);
+        simpleBlock(POLISHED_PALEORITE.get());
+        stairsWithItem(POLISHED_PALEORITE_STAIRS, POLISHED_PALEORITE);
+        slabWithItem(POLISHED_PALEORITE_SLAB, POLISHED_PALEORITE);
 
-        simpleBlock(MINEBENTBlocks.ASHENITE.get());
-        stairsWithItem(MINEBENTBlocks.ASHENITE_STAIRS, MINEBENTBlocks.ASHENITE);
-        slabWithItem(MINEBENTBlocks.ASHENITE_SLAB, MINEBENTBlocks.ASHENITE);
-        wallWithItem(MINEBENTBlocks.ASHENITE_WALL, MINEBENTBlocks.ASHENITE);
+        simpleBlock(ASHENITE.get());
+        stairsWithItem(ASHENITE_STAIRS, ASHENITE);
+        slabWithItem(ASHENITE_SLAB, ASHENITE);
+        wallWithItem(ASHENITE_WALL, ASHENITE);
 
-        simpleBlock(MINEBENTBlocks.POLISHED_ASHENITE.get());
-        stairsWithItem(MINEBENTBlocks.POLISHED_ASHENITE_STAIRS, MINEBENTBlocks.POLISHED_ASHENITE);
-        slabWithItem(MINEBENTBlocks.POLISHED_ASHENITE_SLAB, MINEBENTBlocks.POLISHED_ASHENITE);
+        simpleBlock(POLISHED_ASHENITE.get());
+        stairsWithItem(POLISHED_ASHENITE_STAIRS, POLISHED_ASHENITE);
+        slabWithItem(POLISHED_ASHENITE_SLAB, POLISHED_ASHENITE);
 
-        simpleBlock(MINEBENTBlocks.TROLLSTONE_COAL_ORE.get());
-        simpleBlock(MINEBENTBlocks.TROLLSTONE_COPPER_ORE.get());
-        simpleBlock(MINEBENTBlocks.TROLLSTONE_IRON_ORE.get());
-        simpleBlock(MINEBENTBlocks.TROLLSTONE_REDSTONE_ORE.get());
-        simpleBlock(MINEBENTBlocks.TROLLSTONE_GOLD_ORE.get());
-        simpleBlock(MINEBENTBlocks.TROLLSTONE_LAPIS_ORE.get());
-        simpleBlock(MINEBENTBlocks.TROLLSTONE_DIAMOND_ORE.get());
-        simpleBlock(MINEBENTBlocks.TROLLSTONE_QUARTZ_ORE.get());
-        simpleBlock(MINEBENTBlocks.TROLLSTONE_CRUXITE_ORE.get());
-        simpleBlock(MINEBENTBlocks.TROLLSTONE_URANIUM_ORE.get());
-        simpleBlock(MINEBENTBlocks.TROLLSTONE_RUBY_ORE.get());
-        simpleBlock(MINEBENTBlocks.TROLLSLATE_COAL_ORE.get());
-        simpleBlock(MINEBENTBlocks.TROLLSLATE_COPPER_ORE.get());
-        simpleBlock(MINEBENTBlocks.TROLLSLATE_IRON_ORE.get());
-        simpleBlock(MINEBENTBlocks.TROLLSLATE_REDSTONE_ORE.get());
-        simpleBlock(MINEBENTBlocks.TROLLSLATE_GOLD_ORE.get());
-        simpleBlock(MINEBENTBlocks.TROLLSLATE_LAPIS_ORE.get());
-        simpleBlock(MINEBENTBlocks.TROLLSLATE_DIAMOND_ORE.get());
-        simpleBlock(MINEBENTBlocks.TROLLSLATE_URANIUM_ORE.get());
-        simpleBlock(MINEBENTBlocks.TROLLSLATE_RUBY_ORE.get());
+        simpleBlock(TROLLSTONE_COAL_ORE.get());
+        simpleBlock(TROLLSTONE_COPPER_ORE.get());
+        simpleBlock(TROLLSTONE_IRON_ORE.get());
+        simpleBlock(TROLLSTONE_REDSTONE_ORE.get());
+        simpleBlock(TROLLSTONE_GOLD_ORE.get());
+        simpleBlock(TROLLSTONE_LAPIS_ORE.get());
+        simpleBlock(TROLLSTONE_DIAMOND_ORE.get());
+        simpleBlock(TROLLSTONE_QUARTZ_ORE.get());
+        simpleBlock(TROLLSTONE_CRUXITE_ORE.get());
+        simpleBlock(TROLLSTONE_URANIUM_ORE.get());
+        simpleBlock(TROLLSTONE_RUBY_ORE.get());
+        simpleBlock(TROLLSLATE_COAL_ORE.get());
+        simpleBlock(TROLLSLATE_COPPER_ORE.get());
+        simpleBlock(TROLLSLATE_IRON_ORE.get());
+        simpleBlock(TROLLSLATE_REDSTONE_ORE.get());
+        simpleBlock(TROLLSLATE_GOLD_ORE.get());
+        simpleBlock(TROLLSLATE_LAPIS_ORE.get());
+        simpleBlock(TROLLSLATE_DIAMOND_ORE.get());
+        simpleBlock(TROLLSLATE_URANIUM_ORE.get());
+        simpleBlock(TROLLSLATE_RUBY_ORE.get());
 
-        simpleBlock(MINEBENTBlocks.RED_STONE.get());
-        wallWithItem(MINEBENTBlocks.RED_STONE_WALL, MINEBENTBlocks.RED_STONE);
-        buttonWithItem(MINEBENTBlocks.RED_STONE_BUTTON, MINEBENTBlocks.RED_STONE);
-        pressurePlateWithItem(MINEBENTBlocks.RED_STONE_PRESSURE_PLATE, MINEBENTBlocks.RED_STONE);
+        simpleBlock(RED_STONE.get());
+        wallWithItem(RED_STONE_WALL, RED_STONE);
+        buttonWithItem(RED_STONE_BUTTON, RED_STONE);
+        pressurePlateWithItem(RED_STONE_PRESSURE_PLATE, RED_STONE);
 
-        simpleBlock(MINEBENTBlocks.POLISHED_RED_STONE.get());
-        stairsWithItem(MINEBENTBlocks.POLISHED_RED_STONE_STAIRS, MINEBENTBlocks.POLISHED_RED_STONE);
-        slabWithItem(MINEBENTBlocks.POLISHED_RED_STONE_SLAB, MINEBENTBlocks.POLISHED_RED_STONE);
-        wallWithItem(MINEBENTBlocks.POLISHED_RED_STONE_WALL, MINEBENTBlocks.POLISHED_RED_STONE);
+        simpleBlock(POLISHED_RED_STONE.get());
+        stairsWithItem(POLISHED_RED_STONE_STAIRS, POLISHED_RED_STONE);
+        slabWithItem(POLISHED_RED_STONE_SLAB, POLISHED_RED_STONE);
+        wallWithItem(POLISHED_RED_STONE_WALL, POLISHED_RED_STONE);
 
-        simpleBlock(MINEBENTBlocks.RED_STONE_BRICKS.get());
-        wallWithItem(MINEBENTBlocks.RED_STONE_BRICK_WALL, MINEBENTBlocks.RED_STONE_BRICKS);
+        simpleBlock(RED_STONE_BRICKS.get());
+        wallWithItem(RED_STONE_BRICK_WALL, RED_STONE_BRICKS);
 
-        logBlock(MINEBENTBlocks.RED_STONE_COLUMN.get());
-        logBlock(MINEBENTBlocks.RED_STONE_BRICK_TRIM.get());
-        simpleBlock(MINEBENTBlocks.CHISELED_RED_STONE_BRICKS.get());
+        logBlock(RED_STONE_COLUMN.get());
+        logBlock(RED_STONE_BRICK_TRIM.get());
+        simpleBlock(CHISELED_RED_STONE_BRICKS.get());
 
-        simpleBlock(MINEBENTBlocks.HORIZONTAL_RED_STONE_BRICKS.get());
-        stairsWithItem(MINEBENTBlocks.HORIZONTAL_RED_STONE_BRICK_STAIRS, MINEBENTBlocks.HORIZONTAL_RED_STONE_BRICKS);
-        slabWithItem(MINEBENTBlocks.HORIZONTAL_RED_STONE_BRICK_SLAB, MINEBENTBlocks.HORIZONTAL_RED_STONE_BRICKS);
-        wallWithItem(MINEBENTBlocks.HORIZONTAL_RED_STONE_BRICK_WALL, MINEBENTBlocks.HORIZONTAL_RED_STONE_BRICKS);
+        simpleBlock(HORIZONTAL_RED_STONE_BRICKS.get());
+        stairsWithItem(HORIZONTAL_RED_STONE_BRICK_STAIRS, HORIZONTAL_RED_STONE_BRICKS);
+        slabWithItem(HORIZONTAL_RED_STONE_BRICK_SLAB, HORIZONTAL_RED_STONE_BRICKS);
+        wallWithItem(HORIZONTAL_RED_STONE_BRICK_WALL, HORIZONTAL_RED_STONE_BRICKS);
 
-        simpleBlock(MINEBENTBlocks.VERTICAL_RED_STONE_BRICKS.get());
-        stairsWithItem(MINEBENTBlocks.VERTICAL_RED_STONE_BRICK_STAIRS, MINEBENTBlocks.VERTICAL_RED_STONE_BRICKS);
-        slabWithItem(MINEBENTBlocks.VERTICAL_RED_STONE_BRICK_SLAB, MINEBENTBlocks.VERTICAL_RED_STONE_BRICKS);
-        wallWithItem(MINEBENTBlocks.VERTICAL_RED_STONE_BRICK_WALL, MINEBENTBlocks.VERTICAL_RED_STONE_BRICKS);
+        simpleBlock(VERTICAL_RED_STONE_BRICKS.get());
+        stairsWithItem(VERTICAL_RED_STONE_BRICK_STAIRS, VERTICAL_RED_STONE_BRICKS);
+        slabWithItem(VERTICAL_RED_STONE_BRICK_SLAB, VERTICAL_RED_STONE_BRICKS);
+        wallWithItem(VERTICAL_RED_STONE_BRICK_WALL, VERTICAL_RED_STONE_BRICKS);
 
-//        trimWithItem(MINEBENTBlocks.RED_STONE_BRICK_TRIM,
+//        trimWithItem(RED_STONE_BRICK_TRIM,
 //                id -> models().cubeColumn(
 //                        id.getPath(),
 //                        texture(id),
@@ -182,52 +184,52 @@ public class BENTBlockstateProvider extends BlockStateProvider {
 //                        texture(id.withSuffix("_flipped")),
 //                        texture("red_stone_bricks")));
 
-        simpleHorizontalWithItem(MINEBENTBlocks.RED_STONE_BRICK_EMBEDDED_LADDER,
+        simpleHorizontalWithItem(RED_STONE_BRICK_EMBEDDED_LADDER,
                 id -> models().getExistingFile(id));
-        simpleHorizontalWithItem(MINEBENTBlocks.STEEP_RED_STONE_BRICK_STAIRS_BASE, this::existing);
-        simpleHorizontalWithItem(MINEBENTBlocks.STEEP_RED_STONE_BRICK_STAIRS_TOP, this::existing);
+        simpleHorizontalWithItem(STEEP_RED_STONE_BRICK_STAIRS_BASE, this::existing);
+        simpleHorizontalWithItem(STEEP_RED_STONE_BRICK_STAIRS_TOP, this::existing);
 
-        stairsWithItem(MINEBENTBlocks.RED_STONE_STAIRS, MINEBENTBlocks.RED_STONE);
-        stairsWithItem(MINEBENTBlocks.RED_STONE_BRICK_STAIRS, MINEBENTBlocks.RED_STONE_BRICKS);
-        slabWithItem(MINEBENTBlocks.RED_STONE_SLAB, MINEBENTBlocks.RED_STONE);
-        slabWithItem(MINEBENTBlocks.RED_STONE_BRICK_SLAB, MINEBENTBlocks.RED_STONE_BRICKS);
+        stairsWithItem(RED_STONE_STAIRS, RED_STONE);
+        stairsWithItem(RED_STONE_BRICK_STAIRS, RED_STONE_BRICKS);
+        slabWithItem(RED_STONE_SLAB, RED_STONE);
+        slabWithItem(RED_STONE_BRICK_SLAB, RED_STONE_BRICKS);
 
-        simpleBlock(MINEBENTBlocks.RED_STONE_BRICK_FROG.get());
-        simpleBlock(MINEBENTBlocks.RED_STONE_BRICK_LOTUS.get());
-        simpleBlock(MINEBENTBlocks.RED_STONE_BRICK_NAK_LEFT.get());
-        simpleBlock(MINEBENTBlocks.RED_STONE_BRICK_NAK_RIGHT.get());
-        simpleBlock(MINEBENTBlocks.RED_STONE_BRICK_SKAIA.get());
+        simpleBlock(RED_STONE_BRICK_FROG.get());
+        simpleBlock(RED_STONE_BRICK_LOTUS.get());
+        simpleBlock(RED_STONE_BRICK_NAK_LEFT.get());
+        simpleBlock(RED_STONE_BRICK_NAK_RIGHT.get());
+        simpleBlock(RED_STONE_BRICK_SKAIA.get());
 
-        simpleBlock(MINEBENTBlocks.BLUE_STONE.get());
-        wallWithItem(MINEBENTBlocks.BLUE_STONE_WALL, MINEBENTBlocks.BLUE_STONE);
-        buttonWithItem(MINEBENTBlocks.BLUE_STONE_BUTTON, MINEBENTBlocks.BLUE_STONE);
-        pressurePlateWithItem(MINEBENTBlocks.BLUE_STONE_PRESSURE_PLATE, MINEBENTBlocks.BLUE_STONE);
+        simpleBlock(BLUE_STONE.get());
+        wallWithItem(BLUE_STONE_WALL, BLUE_STONE);
+        buttonWithItem(BLUE_STONE_BUTTON, BLUE_STONE);
+        pressurePlateWithItem(BLUE_STONE_PRESSURE_PLATE, BLUE_STONE);
 
-        simpleBlock(MINEBENTBlocks.POLISHED_BLUE_STONE.get());
-        stairsWithItem(MINEBENTBlocks.POLISHED_BLUE_STONE_STAIRS, MINEBENTBlocks.POLISHED_BLUE_STONE);
-        slabWithItem(MINEBENTBlocks.POLISHED_BLUE_STONE_SLAB, MINEBENTBlocks.POLISHED_BLUE_STONE);
-        wallWithItem(MINEBENTBlocks.POLISHED_BLUE_STONE_WALL, MINEBENTBlocks.POLISHED_BLUE_STONE);
+        simpleBlock(POLISHED_BLUE_STONE.get());
+        stairsWithItem(POLISHED_BLUE_STONE_STAIRS, POLISHED_BLUE_STONE);
+        slabWithItem(POLISHED_BLUE_STONE_SLAB, POLISHED_BLUE_STONE);
+        wallWithItem(POLISHED_BLUE_STONE_WALL, POLISHED_BLUE_STONE);
 
-        simpleBlock(MINEBENTBlocks.BLUE_STONE_BRICKS.get());
-        wallWithItem(MINEBENTBlocks.BLUE_STONE_BRICK_WALL, MINEBENTBlocks.BLUE_STONE_BRICKS);
+        simpleBlock(BLUE_STONE_BRICKS.get());
+        wallWithItem(BLUE_STONE_BRICK_WALL, BLUE_STONE_BRICKS);
 
-        logBlock(MINEBENTBlocks.BLUE_STONE_COLUMN.get());
-        logBlock(MINEBENTBlocks.BLUE_STONE_BRICK_TRIM.get());
-        simpleBlock(MINEBENTBlocks.CHISELED_BLUE_STONE_BRICKS.get());
+        logBlock(BLUE_STONE_COLUMN.get());
+        logBlock(BLUE_STONE_BRICK_TRIM.get());
+        simpleBlock(CHISELED_BLUE_STONE_BRICKS.get());
 
-        simpleBlock(MINEBENTBlocks.HORIZONTAL_BLUE_STONE_BRICKS.get());
-        stairsWithItem(MINEBENTBlocks.HORIZONTAL_BLUE_STONE_BRICK_STAIRS, MINEBENTBlocks.HORIZONTAL_BLUE_STONE_BRICKS);
-        slabWithItem(MINEBENTBlocks.HORIZONTAL_BLUE_STONE_BRICK_SLAB, MINEBENTBlocks.HORIZONTAL_BLUE_STONE_BRICKS);
-        wallWithItem(MINEBENTBlocks.HORIZONTAL_BLUE_STONE_BRICK_WALL, MINEBENTBlocks.HORIZONTAL_BLUE_STONE_BRICKS);
+        simpleBlock(HORIZONTAL_BLUE_STONE_BRICKS.get());
+        stairsWithItem(HORIZONTAL_BLUE_STONE_BRICK_STAIRS, HORIZONTAL_BLUE_STONE_BRICKS);
+        slabWithItem(HORIZONTAL_BLUE_STONE_BRICK_SLAB, HORIZONTAL_BLUE_STONE_BRICKS);
+        wallWithItem(HORIZONTAL_BLUE_STONE_BRICK_WALL, HORIZONTAL_BLUE_STONE_BRICKS);
 
-        simpleBlock(MINEBENTBlocks.VERTICAL_BLUE_STONE_BRICKS.get());
-        stairsWithItem(MINEBENTBlocks.VERTICAL_BLUE_STONE_BRICK_STAIRS, MINEBENTBlocks.VERTICAL_BLUE_STONE_BRICKS);
-        slabWithItem(MINEBENTBlocks.VERTICAL_BLUE_STONE_BRICK_SLAB, MINEBENTBlocks.VERTICAL_BLUE_STONE_BRICKS);
-        wallWithItem(MINEBENTBlocks.VERTICAL_BLUE_STONE_BRICK_WALL, MINEBENTBlocks.VERTICAL_BLUE_STONE_BRICKS);
+        simpleBlock(VERTICAL_BLUE_STONE_BRICKS.get());
+        stairsWithItem(VERTICAL_BLUE_STONE_BRICK_STAIRS, VERTICAL_BLUE_STONE_BRICKS);
+        slabWithItem(VERTICAL_BLUE_STONE_BRICK_SLAB, VERTICAL_BLUE_STONE_BRICKS);
+        wallWithItem(VERTICAL_BLUE_STONE_BRICK_WALL, VERTICAL_BLUE_STONE_BRICKS);
 
-//        simpleHorizontalWithItem(MINEBENTBlocks.BLUE_STONE_BRICK_EMBEDDED_LADDER,
+//        simpleHorizontalWithItem(BLUE_STONE_BRICK_EMBEDDED_LADDER,
 //                id -> models().getExistingFile(id));
-//        trimWithItem(MINEBENTBlocks.BLUE_STONE_BRICK_TRIM,
+//        trimWithItem(BLUE_STONE_BRICK_TRIM,
 //                id -> models().cubeColumn(
 //                        id.getPath(),
 //                        texture(id),
@@ -236,21 +238,23 @@ public class BENTBlockstateProvider extends BlockStateProvider {
 //                        id.withSuffix("_flipped").getPath(),
 //                        texture(id.withSuffix("_flipped")),
 //                        texture("blue_stone_bricks")));
-        simpleBlock(MINEBENTBlocks.BLUE_STONE_BRICK_IGUANA_LEFT.get());
-        simpleBlock(MINEBENTBlocks.BLUE_STONE_BRICK_IGUANA_RIGHT.get());
-        simpleBlock(MINEBENTBlocks.BLUE_STONE_BRICK_SALAMANDER_LEFT.get());
-        simpleBlock(MINEBENTBlocks.BLUE_STONE_BRICK_SALAMANDER_RIGHT.get());
-        simpleBlock(MINEBENTBlocks.BLUE_STONE_BRICK_TURTLE.get());
+        simpleBlock(BLUE_STONE_BRICK_IGUANA_LEFT.get());
+        simpleBlock(BLUE_STONE_BRICK_IGUANA_RIGHT.get());
+        simpleBlock(BLUE_STONE_BRICK_SALAMANDER_LEFT.get());
+        simpleBlock(BLUE_STONE_BRICK_SALAMANDER_RIGHT.get());
+        simpleBlock(BLUE_STONE_BRICK_TURTLE.get());
 
-        stairsWithItem(MINEBENTBlocks.BLUE_STONE_STAIRS, MINEBENTBlocks.BLUE_STONE);
-        stairsWithItem(MINEBENTBlocks.BLUE_STONE_BRICK_STAIRS, MINEBENTBlocks.BLUE_STONE_BRICKS);
-        slabWithItem(MINEBENTBlocks.BLUE_STONE_SLAB, MINEBENTBlocks.BLUE_STONE);
-        slabWithItem(MINEBENTBlocks.BLUE_STONE_BRICK_SLAB, MINEBENTBlocks.BLUE_STONE_BRICKS);
+        stairsWithItem(BLUE_STONE_STAIRS, BLUE_STONE);
+        stairsWithItem(BLUE_STONE_BRICK_STAIRS, BLUE_STONE_BRICKS);
+        slabWithItem(BLUE_STONE_SLAB, BLUE_STONE);
+        slabWithItem(BLUE_STONE_BRICK_SLAB, BLUE_STONE_BRICKS);
 
-        simpleHorizontalWithItem(MINEBENTBlocks.BLUE_STONE_BRICK_EMBEDDED_LADDER,
+        simpleHorizontalWithItem(BLUE_STONE_BRICK_EMBEDDED_LADDER,
                 id -> models().getExistingFile(id));
-        simpleHorizontalWithItem(MINEBENTBlocks.STEEP_BLUE_STONE_BRICK_STAIRS_BASE, this::existing);
-        simpleHorizontalWithItem(MINEBENTBlocks.STEEP_BLUE_STONE_BRICK_STAIRS_TOP, this::existing);
+        simpleHorizontalWithItem(STEEP_BLUE_STONE_BRICK_STAIRS_BASE, this::existing);
+        simpleHorizontalWithItem(STEEP_BLUE_STONE_BRICK_STAIRS_TOP, this::existing);
+
+        //logBlock(COBALT_LOG);
     }
 
     private ModelFile existing(ResourceLocation id)
