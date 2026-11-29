@@ -1,6 +1,7 @@
 package com.grimalkinAspirant.minebent.data.tag;
 
 import com.grimalkinAspirant.minebent.MINEBENT;
+import com.grimalkinAspirant.minebent.items.MINEBENTBlocks;
 import com.grimalkinAspirant.minebent.items.MINEBENTItems;
 import com.grimalkinAspirant.minebent.items.MINEBENTTags;
 import com.mraof.minestuck.Minestuck;
@@ -348,7 +349,7 @@ public final class BENTBlockTagsProvider extends BlockTagsProvider
 
     private static Block[] relevantBlocks(Predicate<Block> predicate)
     {
-        return MSBlocks.REGISTER.getEntries().stream().map(Supplier::get).filter(predicate).toArray(Block[]::new);
+        return MINEBENT.BLOCKS.getEntries().stream().map(Supplier::get).filter(predicate).toArray(Block[]::new);
     }
 
 	@Override
