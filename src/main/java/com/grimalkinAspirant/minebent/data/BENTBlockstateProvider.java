@@ -3,15 +3,10 @@ package com.grimalkinAspirant.minebent.data;
 import com.grimalkinAspirant.minebent.MINEBENT;
 import static com.grimalkinAspirant.minebent.items.MINEBENTBlocks.*;
 
-import com.grimalkinAspirant.minebent.items.MINEBENTBlocks;
-import com.grimalkinAspirant.minebent.items.MINEBENTItems;
-import com.mraof.minestuck.block.MSBlocks;
 import com.mraof.minestuck.block.MSProperties;
-import com.mraof.minestuck.data.MSBlockStateProvider;
 import net.minecraft.core.Direction;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.server.packs.resources.Resource;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
@@ -22,8 +17,6 @@ import net.neoforged.neoforge.registries.DeferredBlock;
 
 import java.util.function.Function;
 import java.util.function.Supplier;
-
-import static net.minecraft.client.gui.components.ImageWidget.texture;
 
 public class BENTBlockstateProvider extends BlockStateProvider {
     public BENTBlockstateProvider(PackOutput output, ExistingFileHelper exFileHelper) {
@@ -146,6 +139,24 @@ public class BENTBlockstateProvider extends BlockStateProvider {
         simpleBlock(TROLLSLATE_DIAMOND_ORE.get());
         simpleBlock(TROLLSLATE_URANIUM_ORE.get());
         simpleBlock(TROLLSLATE_RUBY_ORE.get());
+
+//        simpleBlock(COBALT_WOOD.get());
+//        simpleBlock(STRIPPED_COBALT_WOOD.get());
+//        simpleBlock(COBALT_PLANKS.get());
+//        simpleBlock(COBALT_LEAVES.get());
+//        stairsWithItem(COBALT_PLANKS_STAIRS, COBALT_PLANKS);
+//        slabWithItem(COBALT_PLANKS_SLAB, COBALT_PLANKS);
+//        logBlock(COBALT_LOG.get());
+//        logBlock(STRIPPED_COBALT_LOG.get());
+//        fenceWithItem(COBALT_PLANKS_FENCE, COBALT_PLANKS);
+//        fenceGateWithItem(COBALT_PLANKS_FENCE_GATE, COBALT_PLANKS);
+//        simpleBlock(COBALT_SAPLING,
+//                id -> models().cross(id.getPath(), texture(id)).renderType("cutout"));
+//        flatItem(COBALT_SAPLING, MSBlockStateProvider::texture);
+//        pottedSaplingBlock(POTTED_COBALT_SAPLING, COBALT_SAPLING);
+//        simpleDoorBlock(COBALT_PLANKS_DOOR);
+//        flatItem(COBALT_PLANKS_DOOR, MSBlockStateProvider::itemTexture);
+//        trapDoorWithItem(COBALT_PLANKS_TRAPDOOR);
 
         simpleBlock(RED_STONE.get());
         wallWithItem(RED_STONE_WALL, RED_STONE);
@@ -380,12 +391,6 @@ public class BENTBlockstateProvider extends BlockStateProvider {
     }
 
     @SuppressWarnings("SameParameterValue")
-    private void simpleHorizontalWithItem(DeferredBlock<?> block, int angleOffset, Function<ResourceLocation, ModelFile> modelProvider)
-    {
-        var model = modelProvider.apply(block.getId());
-        simpleHorizontal(block, angleOffset, $ -> model);
-        simpleBlockItem(block.get(), model);
-    }
 
     public static ResourceLocation id(String path)
     {

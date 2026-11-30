@@ -1,14 +1,13 @@
 package com.grimalkinAspirant.minebent.items;
 
+import com.grimalkinAspirant.minebent.world.MINEBENTFeatures;
 import com.mraof.minestuck.Minestuck;
 import com.mraof.minestuck.block.*;
-import com.mraof.minestuck.block.plant.AspectSaplingBlock;
-import com.mraof.minestuck.block.plant.FlammableLeavesBlock;
-import com.mraof.minestuck.block.plant.FlammableLogBlock;
-import com.mraof.minestuck.block.plant.StrippableFlammableLogBlock;
+import com.mraof.minestuck.block.plant.*;
 import com.mraof.minestuck.item.MSItems;
 import com.mraof.minestuck.world.gen.feature.MSCFeatures;
 import net.minecraft.core.BlockPos;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.item.*;
 import net.minecraft.world.level.BlockGetter;
@@ -18,10 +17,12 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
+import net.minecraft.world.level.block.state.properties.WoodType;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredItem;
+import net.minecraft.world.level.block.state.BlockBehaviour.Properties;
 
 import java.util.Optional;
 
@@ -121,6 +122,20 @@ public class MINEBENTBlocks {
     public static final DeferredBlock<SlabBlock> BROODSTONE_BRICK_SLAB = BLOCKS.register("broodstone_brick_slab", () -> new SlabBlock(ofFullCopy(BROODSTONE_BRICKS.get())));
     public static final DeferredBlock<WallBlock> BROODSTONE_BRICK_WALL = BLOCKS.register("broodstone_brick_wall", () -> new WallBlock(ofFullCopy(BROODSTONE_BRICKS.get())));
 
+//    public static final DeferredBlock<RotatedPillarBlock> STRIPPED_COBALT_LOG = BLOCKS.register("stripped_cobalt_log", () -> new FlammableLogBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLUE).ignitedByLava().instrument(NoteBlockInstrument.BASS).strength(2.0F).sound(SoundType.WOOD)));
+//    public static final DeferredBlock<Block> STRIPPED_COBALT_WOOD = BLOCKS.register("stripped_cobalt_wood", () -> new FlammableLogBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLUE).ignitedByLava().instrument(NoteBlockInstrument.BASS).strength(2.0F).sound(SoundType.WOOD)));
+//    public static final DeferredBlock<RotatedPillarBlock> COBALT_LOG = BLOCKS.register("cobalt_log", () -> new StrippableFlammableLogBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).ignitedByLava().instrument(NoteBlockInstrument.BASS).strength(2.0F).sound(SoundType.WOOD), () -> ((Block)STRIPPED_COBALT_LOG.get()).defaultBlockState()));
+//    public static final DeferredBlock<Block> COBALT_WOOD = BLOCKS.register("cobalt_wood", () -> new StrippableFlammableLogBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).ignitedByLava().instrument(NoteBlockInstrument.BASS).strength(2.0F).sound(SoundType.WOOD), () -> ((Block)STRIPPED_COBALT_WOOD.get()).defaultBlockState()));
+//    public static final DeferredBlock<Block> COBALT_LEAVES = BLOCKS.register("cobalt_leaves", () -> new FlammableLeavesBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.AZALEA_LEAVES).mapColor(MapColor.COLOR_PINK)));
+//    public static final DeferredBlock<SaplingBlock> COBALT_SAPLING = BLOCKS.register("cobalt_sapling", () -> new SaplingBlock(new TreeGrower(ResourceLocation.fromNamespaceAndPath("minebent", "cobalt_leaves").toString(), Optional.empty(), Optional.of(MINEBENTFeatures.COBALT_TREE), Optional.empty()), BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).pushReaction(PushReaction.DESTROY).noCollission().randomTicks().strength(0.0F).sound(SoundType.GRASS)));
+//    public static final DeferredBlock<MSPottedSaplings> POTTED_COBALT_SAPLING = BLOCKS.register("potted_cobalt_sapling", () -> new FlowerPotBlock(() -> (FlowerPotBlock)Blocks.FLOWER_POT, COBALT_SAPLING, BlockBehaviour.Properties.ofFullCopy(Blocks.POTTED_OAK_SAPLING)));
+//    public static final DeferredBlock<Block> COBALT_PLANKS = BLOCKS.register("cobalt_planks", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.WARPED_PLANKS)));
+//    public static final DeferredBlock<SlabBlock> COBALT_PLANKS_SLAB = BLOCKS.register("cobalt_planks_slab", () -> new SlabBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WARPED_SLAB)));
+//    public static final DeferredBlock<StairBlock> COBALT_PLANKS_STAIRS = BLOCKS.register("cobalt_planks_stairs", () -> new StairBlock(((Block)COBALT_PLANKS.get()).defaultBlockState(), Properties.ofFullCopy(Blocks.WARPED_STAIRS)));
+//    public static final DeferredBlock<FenceBlock> COBALT_PLANKS_FENCE = BLOCKS.register("cobalt_planks_fence", () -> new FenceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WARPED_FENCE)));
+//    public static final DeferredBlock<FenceGateBlock> COBALT_PLANKS_FENCE_GATE = BLOCKS.register("cobalt_planks_fence_gate", () -> new FenceGateBlock(WoodType.WARPED, BlockBehaviour.Properties.ofFullCopy(Blocks.WARPED_FENCE_GATE)));
+//    public static final DeferredBlock<DoorBlock> COBALT_PLANKS_DOOR = BLOCKS.register("cobalt_planks_door", () -> new DoorBlock(BlockSetType.WARPED, BlockBehaviour.Properties.ofFullCopy(Blocks.WARPED_DOOR)));
+//    public static final DeferredBlock<TrapDoorBlock> COBALT_PLANKS_TRAPDOOR = BLOCKS.register("cobalt_planks_trapdoor", () -> new TrapDoorBlock(BlockSetType.WARPED, BlockBehaviour.Properties.ofFullCopy(Blocks.WARPED_DOOR)));
 
 
     // Ores

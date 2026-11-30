@@ -4,19 +4,29 @@ import com.grimalkinAspirant.minebent.MINEBENT;
 import com.grimalkinAspirant.minebent.datagen.BENTDragonArmorFly;
 import com.grimalkinAspirant.minebent.datagen.BENTMagicRangedRightClickEffect;
 import com.grimalkinAspirant.minebent.datagen.BENTRocketArmorFly;
+import com.grimalkinAspirant.minebent.world.MINEBENTFeatures;
 import com.mraof.minestuck.block.*;
 import com.mraof.minestuck.item.*;
 import com.mraof.minestuck.item.armor.MSArmorItem;
 import com.mraof.minestuck.item.weapon.*;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.*;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.grower.TreeGrower;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.BlockSetType;
+import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
+import net.minecraft.world.level.block.state.properties.WoodType;
+import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
+import java.util.Optional;
 import java.util.function.Function;
 
 public class MINEBENTItems {
@@ -326,6 +336,21 @@ public class MINEBENTItems {
     public static final DeferredItem<BlockItem> TROLLSLATE_DIAMOND_ORE = registerBlockItem(MINEBENTBlocks.TROLLSLATE_DIAMOND_ORE);
     public static final DeferredItem<BlockItem> TROLLSLATE_URANIUM_ORE = registerBlockItem(MINEBENTBlocks.TROLLSLATE_URANIUM_ORE);
     public static final DeferredItem<BlockItem> TROLLSLATE_RUBY_ORE = registerBlockItem(MINEBENTBlocks.TROLLSLATE_RUBY_ORE);
+
+//    public static final DeferredItem<BlockItem> STRIPPED_COBALT_LOG = registerBlockItem(MINEBENTBlocks.STRIPPED_COBALT_LOG);
+//    public static final DeferredItem<BlockItem> STRIPPED_COBALT_WOOD = registerBlockItem(MINEBENTBlocks.STRIPPED_COBALT_WOOD);
+//    public static final DeferredItem<BlockItem> COBALT_LOG = registerBlockItem(MINEBENTBlocks.COBALT_LOG);
+//    public static final DeferredItem<BlockItem> COBALT_WOOD = registerBlockItem(MINEBENTBlocks.COBALT_WOOD);
+//    public static final DeferredItem<BlockItem> COBALT_LEAVES = registerBlockItem(MINEBENTBlocks.COBALT_LEAVES);
+//    public static final DeferredItem<BlockItem> COBALT_SAPLING = registerBlockItem(MINEBENTBlocks.COBALT_SAPLING);
+//    public static final DeferredItem<BlockItem> COBALT_PLANKS = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS);
+//    public static final DeferredItem<BlockItem> COBALT_PLANKS_SLAB = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_SLAB);
+//    public static final DeferredItem<BlockItem> COBALT_PLANKS_STAIR = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_STAIRS);
+//    public static final DeferredItem<BlockItem> COBALT_PLANKS_FENCE = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_FENCE);
+//    public static final DeferredItem<BlockItem> COBALT_PLANKS_FENCE_GATE = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_FENCE_GATE);
+//    public static final DeferredItem<BlockItem> COBALT_PLANKS_DOOR = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_DOOR);
+//    public static final DeferredItem<BlockItem> COBALT_PLANKS_TRAPDOOR = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_TRAPDOOR);
+
     public static final DeferredItem<BlockItem> RED_STONE = registerBlockItem(MINEBENTBlocks.RED_STONE);
     public static final DeferredItem<BlockItem> RED_STONE_STAIRS = registerBlockItem(MINEBENTBlocks.RED_STONE_STAIRS);
     public static final DeferredItem<BlockItem> RED_STONE_SLAB = registerBlockItem(MINEBENTBlocks.RED_STONE_SLAB);
