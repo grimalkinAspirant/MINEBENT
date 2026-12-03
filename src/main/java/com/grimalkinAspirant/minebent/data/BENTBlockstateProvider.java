@@ -1,20 +1,29 @@
 package com.grimalkinAspirant.minebent.data;
 
 import com.grimalkinAspirant.minebent.MINEBENT;
+
+import static com.grimalkinAspirant.minebent.MINEBENT.BLOCKS;
 import static com.grimalkinAspirant.minebent.items.MINEBENTBlocks.*;
 
+import com.mraof.minestuck.block.MSBlocks;
 import com.mraof.minestuck.block.MSProperties;
 import net.minecraft.core.Direction;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.grower.TreeGrower;
+import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.block.state.properties.BlockStateProperties;
-import net.minecraft.world.level.block.state.properties.Property;
+import net.minecraft.world.level.block.state.properties.*;
+import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.neoforge.client.model.generators.*;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import net.neoforged.neoforge.registries.DeferredBlock;
+import net.neoforged.neoforge.registries.DeferredItem;
+import net.minecraft.resources.ResourceLocation;
 
+import java.util.Optional;
 import java.util.function.Function;
 import java.util.function.Supplier;
 
@@ -265,7 +274,32 @@ public class BENTBlockstateProvider extends BlockStateProvider {
         simpleHorizontalWithItem(STEEP_BLUE_STONE_BRICK_STAIRS_BASE, this::existing);
         simpleHorizontalWithItem(STEEP_BLUE_STONE_BRICK_STAIRS_TOP, this::existing);
 
-        //logBlock(COBALT_LOG);
+        logBlock(STRIPPED_COBALT_LOG.get());
+        axisWithItem(STRIPPED_COBALT_WOOD,
+                id -> models().cubeColumn(id.getPath(),
+                        texture("stripped_cobalt_log"),
+                        texture("stripped_cobalt_log")));
+        logBlock(COBALT_LOG.get());
+        axisWithItem(COBALT_WOOD,
+                id -> models().cubeColumn(id.getPath(),
+                        texture("cobalt_log"),
+                        texture("cobalt_log")));
+        simpleBlock(COBALT_LEAVES.get());
+        simpleBlock(COBALT_SAPLING, id -> models().cross(id.getPath(), texture(id)).renderType("cutout"));
+        pottedSaplingBlock(POTTED_COBALT_SAPLING, COBALT_SAPLING);
+        simpleBlock(COBALT_PLANKS.get());
+        stairsWithItem(COBALT_PLANKS_STAIRS, COBALT_PLANKS);
+        slabWithItem(COBALT_PLANKS_SLAB, COBALT_PLANKS);
+        buttonWithItem(COBALT_PLANKS_BUTTON, COBALT_PLANKS);
+        pressurePlateWithItem(COBALT_PLANKS_PRESSURE_PLATE, COBALT_PLANKS);
+        fenceWithItem(COBALT_PLANKS_FENCE, COBALT_PLANKS);
+        fenceGateWithItem(COBALT_PLANKS_FENCE_GATE, COBALT_PLANKS);
+        simpleDoorBlock(COBALT_PLANKS_DOOR);
+        trapDoorWithItem(COBALT_PLANKS_TRAPDOOR);
+        signBlock(COBALT_PLANKS_SIGN.get(), COBALT_PLANKS_WALL_SIGN.get(),
+                blockTexture(COBALT_PLANKS.get()));
+//        hangingSignBlock(COBALT_PLANKS_HANGING_SIGN.get(), COBALT_PLANKS_WALL_HANGING_SIGN.get(),
+//                blockTexture(COBALT_PLANKS.get()));
     }
 
     private ModelFile existing(ResourceLocation id)
@@ -390,6 +424,103 @@ public class BENTBlockstateProvider extends BlockStateProvider {
         simpleBlockItem(block.get(), model);
     }
 
+    public void fenceWithItem(Supplier<FenceBlock> block, DeferredBlock<?> sourceBlock)
+    {
+        fenceWithItem(block, sourceBlock.getId().getPath(), texture(sourceBlock));
+    }
+
+    private void fenceWithItem(Supplier<FenceBlock> block, String baseName, ResourceLocation texture)
+    {
+        ModelFile fenceInventory = models().fenceInventory(baseName + "_fence_inventory", texture);
+
+        fenceBlock(block.get(), texture);
+        simpleBlockItem(block.get(), fenceInventory);
+    }
+
+    public void fenceGateWithItem(Supplier<FenceGateBlock> block, DeferredBlock<?> sourceBlock)
+    {
+        fenceGateWithItem(block, sourceBlock.getId().getPath(), texture(sourceBlock));
+    }
+
+    private void fenceGateWithItem(Supplier<FenceGateBlock> block, String baseName, ResourceLocation texture)
+    {
+        ModelFile fenceGateInventory = models().fenceGate(baseName + "_fence_gate", texture);
+        fenceGateBlock(block.get(), texture);
+        simpleBlockItem(block.get(), fenceGateInventory);
+    }
+
+    public void simpleDoorBlock(DeferredBlock<DoorBlock> block)
+    {
+        String baseName = block.getId().getPath();
+        ResourceLocation doorBottom = MINEBENT.id("block/" + baseName + "_bottom");
+        ResourceLocation doorTop = MINEBENT.id("block/" + baseName + "_top");
+
+        doorBlockWithRenderType(block.get(), doorBottom, doorTop, "cutout");
+    }
+
+    public void simpleDoorBlock(DeferredBlock<DoorBlock> block, String renderType)
+    {
+        String baseName = block.getId().getPath();
+        ResourceLocation doorBottom = MINEBENT.id("block/" + baseName + "_bottom");
+        ResourceLocation doorTop = MINEBENT.id("block/" + baseName + "_top");
+
+        doorBlockWithRenderType(block.get(), doorBottom, doorTop, renderType);
+    }
+
+    public void trapDoorWithItem(DeferredBlock<TrapDoorBlock> block)
+    {
+        trapDoorWithItem(block, block.getId().getPath(), texture(block), "cutout");
+    }
+
+    public void trapDoorWithItem(DeferredBlock<TrapDoorBlock> block, String renderType)
+    {
+        trapDoorWithItem(block, block.getId().getPath(), texture(block), renderType);
+    }
+    public void pottedSaplingBlock(DeferredBlock<Block> block, Supplier<? extends Block> saplingBlock) {
+        simpleBlock(block.get(),
+                models().withExistingParent(block.getId().getPath(), "block/flower_pot_cross")
+                        .renderType("cutout").texture("plant", blockTexture(saplingBlock.get())));
+    }
+    private void trapDoorWithItem(Supplier<TrapDoorBlock> block, String baseName, ResourceLocation texture, String renderType)
+    {
+        ModelFile trapDoorInventory = models().trapdoorBottom(baseName + "_bottom", texture);
+
+        trapdoorBlockWithRenderType(block.get(), texture, true, renderType);
+        simpleBlockItem(block.get(), trapDoorInventory);
+    }
+    public void flatItem(DeferredItem<?> item, Function<ResourceLocation, ResourceLocation> textureProvider)
+    {
+        itemModels().withExistingParent(item.getId().getPath(),
+                ResourceLocation.withDefaultNamespace("item/generated")).texture("layer0",
+                textureProvider.apply(item.getId()));
+    }
+    public static ResourceLocation itemTexture(ResourceLocation id)
+    {
+        return id.withPrefix(ModelProvider.ITEM_FOLDER + "/");
+    }
+    public void axisWithItem(DeferredBlock<?> block, Function<ResourceLocation, ModelFile> modelProvider)
+    {
+        var model = modelProvider.apply(block.getId());
+        axisBlock((RotatedPillarBlock) block.get(), model, model);
+        simpleBlockItem(block.get(), model);
+    }
+    public static ResourceLocation texture(DeferredBlock<?> block)
+    {
+        return texture(block.getId());
+    }
+
+    public static ResourceLocation texture(ResourceLocation id)
+    {
+        return id.withPrefix(ModelProvider.BLOCK_FOLDER + "/");
+    }
+
+    public static ResourceLocation texture(String path)
+    {
+        return ResourceLocation.fromNamespaceAndPath(MINEBENT.MODID, ModelProvider.BLOCK_FOLDER + "/" + path);
+    }
+    public String getPath() {
+        return this.path;
+    }
     @SuppressWarnings("SameParameterValue")
 
     public static ResourceLocation id(String path)

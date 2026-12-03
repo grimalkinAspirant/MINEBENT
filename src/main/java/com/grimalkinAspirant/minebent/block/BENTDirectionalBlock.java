@@ -1,7 +1,6 @@
 package com.grimalkinAspirant.minebent.block;
 
 import com.mojang.serialization.MapCodec;
-import com.mraof.minestuck.block.MSDirectionalBlock;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.world.item.context.BlockPlaceContext;
@@ -28,7 +27,7 @@ public class BENTDirectionalBlock extends DirectionalBlock
 	}
 	
 	@Override
-	protected MapCodec<? extends MSDirectionalBlock> codec()
+	protected MapCodec<? extends BENTDirectionalBlock> codec()
 	{
 		return null; //todo
 	}

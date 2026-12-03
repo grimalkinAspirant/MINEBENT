@@ -337,19 +337,23 @@ public class MINEBENTItems {
     public static final DeferredItem<BlockItem> TROLLSLATE_URANIUM_ORE = registerBlockItem(MINEBENTBlocks.TROLLSLATE_URANIUM_ORE);
     public static final DeferredItem<BlockItem> TROLLSLATE_RUBY_ORE = registerBlockItem(MINEBENTBlocks.TROLLSLATE_RUBY_ORE);
 
-//    public static final DeferredItem<BlockItem> STRIPPED_COBALT_LOG = registerBlockItem(MINEBENTBlocks.STRIPPED_COBALT_LOG);
-//    public static final DeferredItem<BlockItem> STRIPPED_COBALT_WOOD = registerBlockItem(MINEBENTBlocks.STRIPPED_COBALT_WOOD);
-//    public static final DeferredItem<BlockItem> COBALT_LOG = registerBlockItem(MINEBENTBlocks.COBALT_LOG);
-//    public static final DeferredItem<BlockItem> COBALT_WOOD = registerBlockItem(MINEBENTBlocks.COBALT_WOOD);
-//    public static final DeferredItem<BlockItem> COBALT_LEAVES = registerBlockItem(MINEBENTBlocks.COBALT_LEAVES);
-//    public static final DeferredItem<BlockItem> COBALT_SAPLING = registerBlockItem(MINEBENTBlocks.COBALT_SAPLING);
-//    public static final DeferredItem<BlockItem> COBALT_PLANKS = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS);
-//    public static final DeferredItem<BlockItem> COBALT_PLANKS_SLAB = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_SLAB);
-//    public static final DeferredItem<BlockItem> COBALT_PLANKS_STAIR = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_STAIRS);
-//    public static final DeferredItem<BlockItem> COBALT_PLANKS_FENCE = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_FENCE);
-//    public static final DeferredItem<BlockItem> COBALT_PLANKS_FENCE_GATE = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_FENCE_GATE);
-//    public static final DeferredItem<BlockItem> COBALT_PLANKS_DOOR = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_DOOR);
-//    public static final DeferredItem<BlockItem> COBALT_PLANKS_TRAPDOOR = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_TRAPDOOR);
+    public static final DeferredItem<BlockItem> STRIPPED_COBALT_LOG = registerBlockItem(MINEBENTBlocks.STRIPPED_COBALT_LOG);
+    public static final DeferredItem<BlockItem> STRIPPED_COBALT_WOOD = registerBlockItem(MINEBENTBlocks.STRIPPED_COBALT_WOOD);
+    public static final DeferredItem<BlockItem> COBALT_LOG = registerBlockItem(MINEBENTBlocks.COBALT_LOG);
+    public static final DeferredItem<BlockItem> COBALT_WOOD = registerBlockItem(MINEBENTBlocks.COBALT_WOOD);
+    public static final DeferredItem<BlockItem> COBALT_LEAVES = registerBlockItem(MINEBENTBlocks.COBALT_LEAVES);
+    public static final DeferredItem<BlockItem> COBALT_SAPLING = registerBlockItem(MINEBENTBlocks.COBALT_SAPLING);
+    public static final DeferredItem<BlockItem> COBALT_PLANKS = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS);
+    public static final DeferredItem<BlockItem> COBALT_PLANKS_SLAB = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_SLAB);
+    public static final DeferredItem<BlockItem> COBALT_PLANKS_STAIRS = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_STAIRS);
+    public static final DeferredItem<BlockItem> COBALT_PLANKS_FENCE = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_FENCE);
+    public static final DeferredItem<BlockItem> COBALT_PLANKS_FENCE_GATE = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_FENCE_GATE);
+    public static final DeferredItem<BlockItem> COBALT_PLANKS_DOOR = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_DOOR);
+    public static final DeferredItem<BlockItem> COBALT_PLANKS_TRAPDOOR = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_TRAPDOOR);
+    public static final DeferredItem<BlockItem> COBALT_PLANKS_BUTTON = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_BUTTON);
+    public static final DeferredItem<BlockItem> COBALT_PLANKS_PRESSURE_PLATE = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_PRESSURE_PLATE);
+    public static final DeferredItem<BlockItem> COBALT_PLANKS_SIGN = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_SIGN);
+    public static final DeferredItem<BlockItem> COBALT_PLANKS_HANGING_SIGN = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_HANGING_SIGN);
 
     public static final DeferredItem<BlockItem> RED_STONE = registerBlockItem(MINEBENTBlocks.RED_STONE);
     public static final DeferredItem<BlockItem> RED_STONE_STAIRS = registerBlockItem(MINEBENTBlocks.RED_STONE_STAIRS);

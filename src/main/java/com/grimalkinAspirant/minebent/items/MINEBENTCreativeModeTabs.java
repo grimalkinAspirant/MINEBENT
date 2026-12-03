@@ -13,6 +13,22 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.util.function.Supplier;
 
+import static com.grimalkinAspirant.minebent.items.MINEBENTBlocks.*;
+import static com.grimalkinAspirant.minebent.items.MINEBENTBlocks.COBALT_LEAVES;
+import static com.grimalkinAspirant.minebent.items.MINEBENTBlocks.COBALT_PLANKS;
+import static com.grimalkinAspirant.minebent.items.MINEBENTBlocks.COBALT_PLANKS_BUTTON;
+import static com.grimalkinAspirant.minebent.items.MINEBENTBlocks.COBALT_PLANKS_DOOR;
+import static com.grimalkinAspirant.minebent.items.MINEBENTBlocks.COBALT_PLANKS_FENCE;
+import static com.grimalkinAspirant.minebent.items.MINEBENTBlocks.COBALT_PLANKS_FENCE_GATE;
+import static com.grimalkinAspirant.minebent.items.MINEBENTBlocks.COBALT_PLANKS_PRESSURE_PLATE;
+import static com.grimalkinAspirant.minebent.items.MINEBENTBlocks.COBALT_PLANKS_SIGN;
+import static com.grimalkinAspirant.minebent.items.MINEBENTBlocks.COBALT_PLANKS_SLAB;
+import static com.grimalkinAspirant.minebent.items.MINEBENTBlocks.COBALT_PLANKS_STAIRS;
+import static com.grimalkinAspirant.minebent.items.MINEBENTBlocks.COBALT_PLANKS_TRAPDOOR;
+import static com.grimalkinAspirant.minebent.items.MINEBENTBlocks.COBALT_PLANKS_WALL_SIGN;
+import static com.grimalkinAspirant.minebent.items.MINEBENTBlocks.COBALT_SAPLING;
+import static com.grimalkinAspirant.minebent.items.MINEBENTBlocks.COBALT_WOOD;
+import static com.grimalkinAspirant.minebent.items.MINEBENTBlocks.POTTED_COBALT_SAPLING;
 import static com.mraof.minestuck.item.MSItems.registerBlockItem;
 
 public class MINEBENTCreativeModeTabs {
@@ -201,6 +217,23 @@ public class MINEBENTCreativeModeTabs {
                          output.accept(MINEBENTItems.TROLLSLATE_DIAMOND_ORE);
                          output.accept(MINEBENTItems.TROLLSLATE_URANIUM_ORE);
                          output.accept(MINEBENTItems.TROLLSLATE_RUBY_ORE);
+                        output.accept(MINEBENTItems.STRIPPED_COBALT_LOG);
+                        output.accept(MINEBENTItems.STRIPPED_COBALT_WOOD);
+                        output.accept(MINEBENTItems.COBALT_LOG);
+                        output.accept(MINEBENTItems.COBALT_WOOD);
+                        output.accept(MINEBENTItems.COBALT_LEAVES);
+                        output.accept(MINEBENTItems.COBALT_SAPLING);
+                        output.accept(MINEBENTItems.COBALT_PLANKS);
+                        output.accept(MINEBENTItems.COBALT_PLANKS_STAIRS);
+                        output.accept(MINEBENTItems.COBALT_PLANKS_SLAB);
+                        output.accept(MINEBENTItems.COBALT_PLANKS_BUTTON);
+                        output.accept(MINEBENTItems.COBALT_PLANKS_PRESSURE_PLATE);
+                        output.accept(MINEBENTItems.COBALT_PLANKS_FENCE);
+                        output.accept(MINEBENTItems.COBALT_PLANKS_FENCE_GATE);
+                        output.accept(MINEBENTItems.COBALT_PLANKS_DOOR);
+                        output.accept(MINEBENTItems.COBALT_PLANKS_TRAPDOOR);
+                        output.accept(MINEBENTItems.COBALT_PLANKS_SIGN);
+//        output.accept(MINEBENTItems.COBALT_PLANKS_HANGING_SIGN);
                          output.accept(MINEBENTItems.RED_STONE);
                          output.accept(MINEBENTItems.RED_STONE_STAIRS);
                          output.accept(MINEBENTItems.RED_STONE_SLAB);
