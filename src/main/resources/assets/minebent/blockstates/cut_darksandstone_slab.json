@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "minebent:block/cut_darksandstone_slab"
+    },
+    "type=double": {
+      "model": "minebent:block/cut_darksandstone"
+    },
+    "type=top": {
+      "model": "minebent:block/cut_darksandstone_slab_top"
+    }
+  }
+}

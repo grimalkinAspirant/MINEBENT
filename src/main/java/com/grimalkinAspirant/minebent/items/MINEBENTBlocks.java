@@ -143,6 +143,29 @@ public class MINEBENTBlocks {
     public static final DeferredBlock<Block> COBALT_PLANKS_HANGING_SIGN = BLOCKS.register("cobalt_planks_hanging_sign", () -> new MSHangingSignBlock(MSWoodTypes.FROST, ofFullCopy(Blocks.OAK_HANGING_SIGN)));
     public static final DeferredBlock<Block> COBALT_PLANKS_WALL_HANGING_SIGN = BLOCKS.register("cobalt_planks_wall_hanging_sign", () -> new MSWallHangingSignBlock(MSWoodTypes.FROST, ofFullCopy(Blocks.OAK_WALL_HANGING_SIGN)));
 
+    public static final DeferredBlock<Block> RAINBOW_SAND = BLOCKS.register("rainbow_sand",() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.SAND)));
+    public static final DeferredBlock<Block> RAINBOW_SANDSTONE = BLOCKS.register("rainbow_sandstone",() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.SAND)));
+    public static final DeferredBlock<SlabBlock> RAINBOW_SANDSTONE_SLAB = BLOCKS.register("rainbow_sandstone_slab",() -> new SlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.SAND)));
+    public static final DeferredBlock<StairBlock> RAINBOW_SANDSTONE_STAIRS = BLOCKS.register("rainbow_sandstone_stairs",() -> new StairBlock(((Block)RAINBOW_SANDSTONE.get()).defaultBlockState(), Properties.ofFullCopy(Blocks.SANDSTONE_STAIRS)));
+    public static final DeferredBlock<WallBlock> RAINBOW_SANDSTONE_WALL = BLOCKS.register("rainbow_sandstone_wall",() -> new WallBlock(ofFullCopy(RAINBOW_SANDSTONE.get())));
+    public static final DeferredBlock<Block> CUT_RAINBOW_SANDSTONE = BLOCKS.register("cut_rainbow_sandstone",() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.SAND)));
+    public static final DeferredBlock<SlabBlock> CUT_RAINBOW_SANDSTONE_SLAB = BLOCKS.register("cut_rainbow_sandstone_slab",() -> new SlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.SAND)));
+    public static final DeferredBlock<Block> SMOOTH_RAINBOW_SANDSTONE = BLOCKS.register("smooth_rainbow_sandstone",() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.SAND)));
+    public static final DeferredBlock<StairBlock> SMOOTH_RAINBOW_SANDSTONE_STAIRS = BLOCKS.register("smooth_rainbow_sandstone_stairs",() -> new StairBlock(((Block)SMOOTH_RAINBOW_SANDSTONE.get()).defaultBlockState(), Properties.ofFullCopy(Blocks.SMOOTH_SANDSTONE_STAIRS)));
+    public static final DeferredBlock<SlabBlock> SMOOTH_RAINBOW_SANDSTONE_SLAB = BLOCKS.register("smooth_rainbow_sandstone_slab",() -> new SlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.SAND)));
+    public static final DeferredBlock<Block> CHISELED_RAINBOW_SANDSTONE = BLOCKS.register("chiseled_rainbow_sandstone",() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.SAND)));
+    public static final DeferredBlock<Block> DARKSAND = BLOCKS.register("darksand",() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.SAND)));
+    public static final DeferredBlock<Block> DARKSANDSTONE = BLOCKS.register("darksandstone",() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.SAND)));
+    public static final DeferredBlock<SlabBlock> DARKSANDSTONE_SLAB = BLOCKS.register("darksandstone_slab",() -> new SlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.SAND)));
+    public static final DeferredBlock<StairBlock> DARKSANDSTONE_STAIRS = BLOCKS.register("darksandstone_stairs",() -> new StairBlock(((Block)DARKSANDSTONE.get()).defaultBlockState(), Properties.ofFullCopy(Blocks.SANDSTONE_STAIRS)));
+    public static final DeferredBlock<WallBlock> DARKSANDSTONE_WALL = BLOCKS.register("darksandstone_wall",() -> new WallBlock(ofFullCopy(DARKSANDSTONE.get())));
+    public static final DeferredBlock<Block> CUT_DARKSANDSTONE = BLOCKS.register("cut_darksandstone",() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.SAND)));
+    public static final DeferredBlock<SlabBlock> CUT_DARKSANDSTONE_SLAB = BLOCKS.register("cut_darksandstone_slab",() -> new SlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.SAND)));
+    public static final DeferredBlock<Block> SMOOTH_DARKSANDSTONE = BLOCKS.register("smooth_darksandstone",() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.SAND)));
+    public static final DeferredBlock<StairBlock> SMOOTH_DARKSANDSTONE_STAIRS = BLOCKS.register("smooth_darksandstone_stairs",() -> new StairBlock(((Block)SMOOTH_DARKSANDSTONE.get()).defaultBlockState(), Properties.ofFullCopy(Blocks.SMOOTH_SANDSTONE_STAIRS)));
+    public static final DeferredBlock<SlabBlock> SMOOTH_DARKSANDSTONE_SLAB = BLOCKS.register("smooth_darksandstone_slab",() -> new SlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.SAND)));
+    public static final DeferredBlock<Block> CHISELED_DARKSANDSTONE = BLOCKS.register("chiseled_darksandstone",() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.SAND)));
+
     // Ores
     public static final DeferredBlock<Block> TROLLSTONE_COAL_ORE = BLOCKS.registerSimpleBlock("trollstone_coal_ore", BlockBehaviour.Properties.of().mapColor(MapColor.STONE));
     public static final DeferredBlock<Block> TROLLSTONE_COPPER_ORE = BLOCKS.registerSimpleBlock("trollstone_copper_ore", BlockBehaviour.Properties.of().mapColor(MapColor.STONE));

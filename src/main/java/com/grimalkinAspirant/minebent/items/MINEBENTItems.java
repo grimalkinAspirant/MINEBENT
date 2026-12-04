@@ -355,6 +355,29 @@ public class MINEBENTItems {
     public static final DeferredItem<BlockItem> COBALT_PLANKS_SIGN = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_SIGN);
     public static final DeferredItem<BlockItem> COBALT_PLANKS_HANGING_SIGN = registerBlockItem(MINEBENTBlocks.COBALT_PLANKS_HANGING_SIGN);
 
+    public static final DeferredItem<BlockItem> RAINBOW_SAND = registerBlockItem(MINEBENTBlocks.RAINBOW_SAND);
+    public static final DeferredItem<BlockItem> RAINBOW_SANDSTONE = registerBlockItem(MINEBENTBlocks.RAINBOW_SANDSTONE);
+    public static final DeferredItem<BlockItem> RAINBOW_SANDSTONE_STAIRS = registerBlockItem(MINEBENTBlocks.RAINBOW_SANDSTONE_STAIRS);
+    public static final DeferredItem<BlockItem> RAINBOW_SANDSTONE_SLAB = registerBlockItem(MINEBENTBlocks.RAINBOW_SANDSTONE_SLAB);
+    public static final DeferredItem<BlockItem> RAINBOW_SANDSTONE_WALL = registerBlockItem(MINEBENTBlocks.RAINBOW_SANDSTONE_WALL);
+    public static final DeferredItem<BlockItem> CUT_RAINBOW_SANDSTONE = registerBlockItem(MINEBENTBlocks.CUT_RAINBOW_SANDSTONE);
+    public static final DeferredItem<BlockItem> SMOOTH_RAINBOW_SANDSTONE = registerBlockItem(MINEBENTBlocks.SMOOTH_RAINBOW_SANDSTONE);
+    public static final DeferredItem<BlockItem> CUT_RAINBOW_SANDSTONE_SLAB = registerBlockItem(MINEBENTBlocks.CUT_RAINBOW_SANDSTONE_SLAB);
+    public static final DeferredItem<BlockItem> SMOOTH_RAINBOW_SANDSTONE_SLAB = registerBlockItem(MINEBENTBlocks.SMOOTH_RAINBOW_SANDSTONE_SLAB);
+    public static final DeferredItem<BlockItem> SMOOTH_RAINBOW_SANDSTONE_STAIRS = registerBlockItem(MINEBENTBlocks.SMOOTH_RAINBOW_SANDSTONE_STAIRS);
+    public static final DeferredItem<BlockItem> CHISELED_RAINBOW_SANDSTONE = registerBlockItem(MINEBENTBlocks.CHISELED_RAINBOW_SANDSTONE);
+    public static final DeferredItem<BlockItem> DARKSAND = registerBlockItem(MINEBENTBlocks.DARKSAND);
+    public static final DeferredItem<BlockItem> DARKSANDSTONE = registerBlockItem(MINEBENTBlocks.DARKSANDSTONE);
+    public static final DeferredItem<BlockItem> DARKSANDSTONE_STAIRS = registerBlockItem(MINEBENTBlocks.DARKSANDSTONE_STAIRS);
+    public static final DeferredItem<BlockItem> DARKSANDSTONE_SLAB = registerBlockItem(MINEBENTBlocks.DARKSANDSTONE_SLAB);
+    public static final DeferredItem<BlockItem> DARKSANDSTONE_WALL = registerBlockItem(MINEBENTBlocks.DARKSANDSTONE_WALL);
+    public static final DeferredItem<BlockItem> CUT_DARKSANDSTONE = registerBlockItem(MINEBENTBlocks.CUT_DARKSANDSTONE);
+    public static final DeferredItem<BlockItem> SMOOTH_DARKSANDSTONE = registerBlockItem(MINEBENTBlocks.SMOOTH_DARKSANDSTONE);
+    public static final DeferredItem<BlockItem> CUT_DARKSANDSTONE_SLAB = registerBlockItem(MINEBENTBlocks.CUT_DARKSANDSTONE_SLAB);
+    public static final DeferredItem<BlockItem> SMOOTH_DARKSANDSTONE_SLAB = registerBlockItem(MINEBENTBlocks.SMOOTH_DARKSANDSTONE_SLAB);
+    public static final DeferredItem<BlockItem> SMOOTH_DARKSANDSTONE_STAIRS = registerBlockItem(MINEBENTBlocks.SMOOTH_DARKSANDSTONE_STAIRS);
+    public static final DeferredItem<BlockItem> CHISELED_DARKSANDSTONE = registerBlockItem(MINEBENTBlocks.CHISELED_DARKSANDSTONE);
+
     public static final DeferredItem<BlockItem> RED_STONE = registerBlockItem(MINEBENTBlocks.RED_STONE);
     public static final DeferredItem<BlockItem> RED_STONE_STAIRS = registerBlockItem(MINEBENTBlocks.RED_STONE_STAIRS);
     public static final DeferredItem<BlockItem> RED_STONE_SLAB = registerBlockItem(MINEBENTBlocks.RED_STONE_SLAB);

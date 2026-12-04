@@ -5,9 +5,15 @@ import com.grimalkinAspirant.minebent.MINEBENT;
 import static com.grimalkinAspirant.minebent.MINEBENT.BLOCKS;
 import static com.grimalkinAspirant.minebent.items.MINEBENTBlocks.*;
 
+import com.mraof.minestuck.Minestuck;
+import com.mraof.minestuck.block.CustomLampBlock;
+import com.mraof.minestuck.block.ItemBlockPair;
 import com.mraof.minestuck.block.MSBlocks;
 import com.mraof.minestuck.block.MSProperties;
+import com.mraof.minestuck.block.machine.ComputerBlock;
+import com.mraof.minestuck.data.MSBlockStateProvider;
 import net.minecraft.core.Direction;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.*;
@@ -22,9 +28,27 @@ import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.minecraft.resources.ResourceLocation;
+import com.mraof.minestuck.Minestuck;
+import com.mraof.minestuck.block.*;
+import com.mraof.minestuck.block.machine.*;
+import com.mraof.minestuck.block.redstone.*;
+import com.mraof.minestuck.item.MSItems;
+import net.minecraft.core.Direction;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.data.PackOutput;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import net.minecraft.world.level.block.state.properties.Property;
+import net.neoforged.neoforge.client.model.generators.*;
+import net.neoforged.neoforge.common.data.ExistingFileHelper;
+import net.neoforged.neoforge.registries.DeferredBlock;
+import net.neoforged.neoforge.registries.DeferredItem;
 
 import java.util.Optional;
 import java.util.function.Function;
+import java.util.function.IntFunction;
 import java.util.function.Supplier;
 
 public class BENTBlockstateProvider extends BlockStateProvider {
@@ -149,23 +173,47 @@ public class BENTBlockstateProvider extends BlockStateProvider {
         simpleBlock(TROLLSLATE_URANIUM_ORE.get());
         simpleBlock(TROLLSLATE_RUBY_ORE.get());
 
-//        simpleBlock(COBALT_WOOD.get());
-//        simpleBlock(STRIPPED_COBALT_WOOD.get());
-//        simpleBlock(COBALT_PLANKS.get());
-//        simpleBlock(COBALT_LEAVES.get());
-//        stairsWithItem(COBALT_PLANKS_STAIRS, COBALT_PLANKS);
-//        slabWithItem(COBALT_PLANKS_SLAB, COBALT_PLANKS);
-//        logBlock(COBALT_LOG.get());
-//        logBlock(STRIPPED_COBALT_LOG.get());
-//        fenceWithItem(COBALT_PLANKS_FENCE, COBALT_PLANKS);
-//        fenceGateWithItem(COBALT_PLANKS_FENCE_GATE, COBALT_PLANKS);
-//        simpleBlock(COBALT_SAPLING,
-//                id -> models().cross(id.getPath(), texture(id)).renderType("cutout"));
-//        flatItem(COBALT_SAPLING, MSBlockStateProvider::texture);
-//        pottedSaplingBlock(POTTED_COBALT_SAPLING, COBALT_SAPLING);
-//        simpleDoorBlock(COBALT_PLANKS_DOOR);
-//        flatItem(COBALT_PLANKS_DOOR, MSBlockStateProvider::itemTexture);
-//        trapDoorWithItem(COBALT_PLANKS_TRAPDOOR);
+        simpleBlock(RAINBOW_SAND.get());
+        simpleBlockWithItem(RAINBOW_SANDSTONE,
+                id -> models().cubeBottomTop(id.getPath(),
+                        texture(id),
+                        texture(id.withSuffix("_bottom")),
+                        texture(id.withSuffix("_top"))));
+        wallWithItem(RAINBOW_SANDSTONE_WALL, RAINBOW_SANDSTONE);
+        simpleBlockWithItem(CUT_RAINBOW_SANDSTONE,
+                id -> models().cubeBottomTop(id.getPath(),
+                        texture(id),
+                        texture(id("rainbow_sandstone_top")),
+                        texture(id("rainbow_sandstone_top"))));
+        simpleBlock(SMOOTH_RAINBOW_SANDSTONE.get());
+        slabWithItem(SMOOTH_RAINBOW_SANDSTONE_SLAB, SMOOTH_RAINBOW_SANDSTONE);
+        stairsWithItem(SMOOTH_RAINBOW_SANDSTONE_STAIRS, SMOOTH_RAINBOW_SANDSTONE);
+        simpleBlockWithItem(CHISELED_RAINBOW_SANDSTONE,
+                id -> models().cubeBottomTop(id.getPath(),
+                        texture(id),
+                        texture(id("rainbow_sandstone_top")),
+                        texture(id("rainbow_sandstone_top"))));
+
+        simpleBlock(DARKSAND.get());
+        simpleBlockWithItem(DARKSANDSTONE,
+                id -> models().cubeBottomTop(id.getPath(),
+                        texture(id),
+                        texture(id.withSuffix("_bottom")),
+                        texture(id.withSuffix("_top"))));
+        wallWithItem(DARKSANDSTONE_WALL, DARKSANDSTONE);
+        simpleBlockWithItem(CUT_DARKSANDSTONE,
+                id -> models().cubeBottomTop(id.getPath(),
+                        texture(id),
+                        texture(id("darksandstone_top")),
+                        texture(id("darksandstone_top"))));
+        simpleBlock(SMOOTH_DARKSANDSTONE.get());
+        slabWithItem(SMOOTH_DARKSANDSTONE_SLAB, SMOOTH_DARKSANDSTONE);
+        stairsWithItem(SMOOTH_DARKSANDSTONE_STAIRS, SMOOTH_DARKSANDSTONE);
+        simpleBlockWithItem(CHISELED_DARKSANDSTONE,
+                id -> models().cubeBottomTop(id.getPath(),
+                        texture(id),
+                        texture(id("darksandstone_top")),
+                        texture(id("darksandstone_top"))));
 
         simpleBlock(RED_STONE.get());
         wallWithItem(RED_STONE_WALL, RED_STONE);
@@ -181,7 +229,6 @@ public class BENTBlockstateProvider extends BlockStateProvider {
         wallWithItem(RED_STONE_BRICK_WALL, RED_STONE_BRICKS);
 
         logBlock(RED_STONE_COLUMN.get());
-        logBlock(RED_STONE_BRICK_TRIM.get());
         simpleBlock(CHISELED_RED_STONE_BRICKS.get());
 
         simpleBlock(HORIZONTAL_RED_STONE_BRICKS.get());
@@ -194,15 +241,16 @@ public class BENTBlockstateProvider extends BlockStateProvider {
         slabWithItem(VERTICAL_RED_STONE_BRICK_SLAB, VERTICAL_RED_STONE_BRICKS);
         wallWithItem(VERTICAL_RED_STONE_BRICK_WALL, VERTICAL_RED_STONE_BRICKS);
 
-//        trimWithItem(RED_STONE_BRICK_TRIM,
-//                id -> models().cubeColumn(
-//                        id.getPath(),
-//                        texture(id),
-//                        texture("red_stone_bricks")),
-//                id -> models().cubeColumn(
-//                        id.withSuffix("_flipped").getPath(),
-//                        texture(id.withSuffix("_flipped")),
-//                        texture("red_stone_bricks")));
+        // Known problem with the frog brick trims
+        trimWithItem(RED_STONE_BRICK_TRIM,
+                id -> models().cubeColumn(
+                        id.getPath(),
+                        texture(id),
+                        texture("red_stone_bricks")),
+                id -> models().cubeColumn(
+                        id.withSuffix("_flipped").getPath(),
+                        texture(id.withSuffix("_flipped")),
+                        texture("red_stone_bricks")));
 
         simpleHorizontalWithItem(RED_STONE_BRICK_EMBEDDED_LADDER,
                 id -> models().getExistingFile(id));
@@ -234,7 +282,6 @@ public class BENTBlockstateProvider extends BlockStateProvider {
         wallWithItem(BLUE_STONE_BRICK_WALL, BLUE_STONE_BRICKS);
 
         logBlock(BLUE_STONE_COLUMN.get());
-        logBlock(BLUE_STONE_BRICK_TRIM.get());
         simpleBlock(CHISELED_BLUE_STONE_BRICKS.get());
 
         simpleBlock(HORIZONTAL_BLUE_STONE_BRICKS.get());
@@ -247,17 +294,16 @@ public class BENTBlockstateProvider extends BlockStateProvider {
         slabWithItem(VERTICAL_BLUE_STONE_BRICK_SLAB, VERTICAL_BLUE_STONE_BRICKS);
         wallWithItem(VERTICAL_BLUE_STONE_BRICK_WALL, VERTICAL_BLUE_STONE_BRICKS);
 
-//        simpleHorizontalWithItem(BLUE_STONE_BRICK_EMBEDDED_LADDER,
-//                id -> models().getExistingFile(id));
-//        trimWithItem(BLUE_STONE_BRICK_TRIM,
-//                id -> models().cubeColumn(
-//                        id.getPath(),
-//                        texture(id),
-//                        texture("blue_stone_bricks")),
-//                id -> models().cubeColumn(
-//                        id.withSuffix("_flipped").getPath(),
-//                        texture(id.withSuffix("_flipped")),
-//                        texture("blue_stone_bricks")));
+        trimWithItem(BLUE_STONE_BRICK_TRIM,
+                id -> models().cubeColumn(
+                        id.getPath(),
+                        texture(id),
+                        texture("blue_stone_bricks")),
+                id -> models().cubeColumn(
+                        id.withSuffix("_flipped").getPath(),
+                        texture(id.withSuffix("_flipped")),
+                        texture("blue_stone_bricks")));
+
         simpleBlock(BLUE_STONE_BRICK_IGUANA_LEFT.get());
         simpleBlock(BLUE_STONE_BRICK_IGUANA_RIGHT.get());
         simpleBlock(BLUE_STONE_BRICK_SALAMANDER_LEFT.get());
@@ -298,8 +344,8 @@ public class BENTBlockstateProvider extends BlockStateProvider {
         trapDoorWithItem(COBALT_PLANKS_TRAPDOOR);
         signBlock(COBALT_PLANKS_SIGN.get(), COBALT_PLANKS_WALL_SIGN.get(),
                 blockTexture(COBALT_PLANKS.get()));
-//        hangingSignBlock(COBALT_PLANKS_HANGING_SIGN.get(), COBALT_PLANKS_WALL_HANGING_SIGN.get(),
-//                blockTexture(COBALT_PLANKS.get()));
+        hangingSignBlock(COBALT_PLANKS_HANGING_SIGN.get(), COBALT_PLANKS_WALL_HANGING_SIGN.get(),
+                blockTexture(COBALT_PLANKS.get()));
     }
 
     private ModelFile existing(ResourceLocation id)
@@ -307,87 +353,117 @@ public class BENTBlockstateProvider extends BlockStateProvider {
         return this.models().getExistingFile(id);
     }
 
-    public void pressurePlateWithItem(Supplier<PressurePlateBlock> block, DeferredBlock<?> sourceBlock)
+    public ModelFile ladder(ResourceLocation id)
     {
-        pressurePlateWithItem(block, sourceBlock.getId().getPath(), blockTexture(sourceBlock.get()));
+        ResourceLocation texture = texture(id);
+        String textureKey = "texture";
+        return this.models().getBuilder(id.getPath())
+                .ao(false)
+                .renderType("cutout")
+                .texture("particle", texture)
+                .texture(textureKey, texture)
+                .element()
+                .from(0, 0, 15.2F)
+                .to(16, 16, 15.2F)
+                .shade(false)
+                .face(Direction.NORTH).uvs(0, 0, 16, 16).texture('#' + textureKey).end()
+                .face(Direction.SOUTH).uvs(0, 0, 16, 16).texture('#' + textureKey).end()
+                .end();
     }
 
-    public void pressurePlateWithItem(Supplier<PressurePlateBlock> block, String baseName, ResourceLocation texture)
+    public void hangingSignBlock(Block signBlock, Block wallSignBlock, ResourceLocation texture)
     {
-        ModelFile pressurePlateInventory = models().pressurePlate(baseName + "_pressure_plate", texture);
-        pressurePlateBlock(block.get(), texture);
-        simpleBlockItem(block.get(), pressurePlateInventory);
+        ModelFile sign = models().sign(name(signBlock), texture);
+        hangingSignBlock(signBlock, wallSignBlock, sign);
     }
 
-    public void buttonWithItem(Supplier<ButtonBlock> block, DeferredBlock<?> sourceBlock)
+    public void hangingSignBlock(Block signBlock, Block wallSignBlock, ModelFile sign)
     {
-        buttonWithItem(block, sourceBlock.getId().getPath(), blockTexture(sourceBlock.get()));
+        simpleBlock(signBlock, sign);
+        simpleBlock(wallSignBlock, sign);
     }
 
-    public void buttonWithItem(Supplier<ButtonBlock> block, String baseName, ResourceLocation texture)
+    private String name(Block block)
     {
-        ModelFile buttonInventory = models().buttonInventory(baseName + "_button_inventory", texture);
-        buttonBlock(block.get(), texture);
-        simpleBlockItem(block.get(), buttonInventory);
+        return key(block).getPath();
     }
 
-    public void wallWithItem(Supplier<WallBlock> block, DeferredBlock<?> sourceBlock){
-        wallWithItem(block, sourceBlock.getId().getPath(), blockTexture(sourceBlock.get()));
-    }
-
-    public void wallWithItem(Supplier<WallBlock> block, String baseName, ResourceLocation texture){
-        wallBlock(block.get(), texture);
-        ModelFile wallInventory = models().wallInventory(baseName + "_wall_inventory", texture);
-        simpleBlockItem(block.get(), wallInventory);
-    }
-
-    public void slabWithItem(Supplier<SlabBlock> block, DeferredBlock<?> sourceBlock){
-        slabWithItem(block, sourceBlock.getId().getPath(), blockTexture(sourceBlock.get()));
-    }
-
-    void slabWithItem(Supplier<SlabBlock> block, String baseName, ResourceLocation texture){
-        slabWithItem(block, baseName, texture, texture);
-    }
-
-    void slabWithItem(Supplier<SlabBlock> block, String baseName, ResourceLocation side, ResourceLocation topBottom){
-        ModelFile slabBottom = models().slab(baseName + "_slab",side, topBottom, topBottom);
-        ModelFile slabTop = models().slabTop(baseName + "_slab_top",side, topBottom, topBottom);
-        ModelFile doubleSlab = models().getExistingFile(id(baseName));
-        slabBlock(block.get(), slabBottom, slabTop, doubleSlab);
-        simpleBlockItem(block.get(), slabBottom);
-    }
-
-    void trimWithItem(DeferredBlock<?> block, Function<ResourceLocation, ModelFile> modelProvider, Function<ResourceLocation, ModelFile> flippedModelProvider)
+    private ResourceLocation key(Block block)
     {
-        var model = modelProvider.apply(block.getId());
-        var flippedModel = flippedModelProvider.apply(block.getId());
-        getVariantBuilder(block.get())
-                .forAllStates(state -> {
-                    Direction dir = state.getValue(BlockStateProperties.FACING);
-                    return ConfiguredModel.builder()
-                            .modelFile(dir == Direction.DOWN || dir == Direction.SOUTH || dir == Direction.WEST
-                                    ? flippedModel : model)
-                            .rotationX(dir.getAxis().isHorizontal() ? 90 : 0)
-                            .rotationY(dir.getAxis().isVertical() ? 0 : (((int) dir.toYRot()) + 180) % 360)
-                            .build();
-                });
-        simpleBlockItem(block.get(), model);
+        return BuiltInRegistries.BLOCK.getKey(block);
     }
 
-    public void stairsWithItem(Supplier<StairBlock> block, DeferredBlock<?> sourceBlock){
-        stairsWithItem(block, sourceBlock.getId().getPath(), blockTexture(sourceBlock.get()));
+    private BlockModelBuilder cubeAll(ResourceLocation id)
+    {
+        return models().cubeAll(id.getPath(), texture(id));
     }
 
-    void stairsWithItem(Supplier<StairBlock> block, String baseName, ResourceLocation texture){
-        stairsWithItem(block, baseName, texture, texture, texture);
+    ModelFile empty(String path, ResourceLocation particleTexture)
+    {
+        return models().getBuilder(path).texture("particle", particleTexture);
     }
 
-    private void stairsWithItem(Supplier<StairBlock> block, String baseName, ResourceLocation side, ResourceLocation bottom, ResourceLocation top){
-        ModelFile stairs = models().stairs(baseName +"_stairs", side, bottom, top);
-        ModelFile stairsInner = models().stairsInner(baseName +"_inner_stairs", side, bottom, top);
-        ModelFile stairsOuter = models().stairsOuter(baseName +"_outer_stairs", side, bottom, top);
-        stairsBlock(block.get(), stairs, stairsInner, stairsOuter);
-        simpleBlockItem(block.get(), stairs);
+    private ModelFile fluidModel(ResourceLocation id)
+    {
+        return empty(id.getPath(), texture(id.withPrefix("still_")));
+    }
+
+    private ConfiguredModel[] variantModels(int count, IntFunction<ModelFile> modelProvider)
+    {
+        ConfiguredModel[] models = new ConfiguredModel[count];
+        for(int i = 0; i < count; i++)
+            models[i] = new ConfiguredModel(modelProvider.apply(i));
+
+        return models;
+    }
+
+    private ConfiguredModel[] weightedVariantModels(int[] weights, IntFunction<ModelFile> modelProvider)
+    {
+        ConfiguredModel[] models = new ConfiguredModel[weights.length];
+        for(int i = 0; i < weights.length; i++)
+            models[i] = ConfiguredModel.builder().modelFile(modelProvider.apply(i)).weight(weights[i]).buildLast();
+
+        return models;
+    }
+
+    @SuppressWarnings("SameParameterValue")
+    public void variantsWithItem(DeferredBlock<?> block, int count, IntFunction<ModelFile> modelProvider)
+    {
+        ConfiguredModel[] models = variantModels(count, modelProvider);
+        getVariantBuilder(block.get()).partialState().setModels(models);
+        simpleBlockItem(block.get(), models[0].model);
+    }
+
+    public void weightedVariantsWithItem(DeferredBlock<?> block, int[] weights, IntFunction<ModelFile> modelProvider)
+    {
+        ConfiguredModel[] models = weightedVariantModels(weights, modelProvider);
+        getVariantBuilder(block.get()).partialState().setModels(models);
+        simpleBlockItem(block.get(), models[0].model);
+    }
+
+    private void fluid(DeferredBlock<LiquidBlock> block)
+    {
+        simpleBlock(block, this::fluidModel);
+    }
+
+    public void simpleBlockWithItem(ItemBlockPair<?, ?> pair)
+    {
+        simpleBlockWithItem(pair::asBlock);
+    }
+
+    public void simpleBlockWithItem(Supplier<Block> block)
+    {
+        simpleBlockWithItem(block.get(), cubeAll(block.get()));
+    }
+
+    public void simpleBlock(DeferredBlock<?> block, Function<ResourceLocation, ModelFile> modelProvider)
+    {
+        simpleBlock(block.get(), modelProvider.apply(block.getId()));
+    }
+
+    public void simpleBlockWithItem(DeferredBlock<?> block, Function<ResourceLocation, ModelFile> modelProvider)
+    {
+        simpleBlockWithItem(block.get(), modelProvider.apply(block.getId()));
     }
 
     public void simpleHorizontal(DeferredBlock<?> block, Function<ResourceLocation, ModelFile> modelProvider)
@@ -422,6 +498,157 @@ public class BENTBlockstateProvider extends BlockStateProvider {
         var model = modelProvider.apply(block.getId());
         simpleHorizontal(block, $ -> model);
         simpleBlockItem(block.get(), model);
+    }
+
+    @SuppressWarnings("SameParameterValue")
+    private void simpleHorizontalWithItem(DeferredBlock<?> block, int angleOffset, Function<ResourceLocation, ModelFile> modelProvider)
+    {
+        var model = modelProvider.apply(block.getId());
+        simpleHorizontal(block, angleOffset, $ -> model);
+        simpleBlockItem(block.get(), model);
+    }
+
+    private void directionalUpWithItem(DeferredBlock<?> block, Function<ResourceLocation, ModelFile> modelProvider)
+    {
+        var model = modelProvider.apply(block.getId());
+        directionalUp(block, $ -> model, MSProperties.MACHINE_TOGGLE, BlockStateProperties.POWERED);
+        simpleBlockItem(block.get(), model);
+    }
+
+    /**
+     * Sets up a blockstate definition with rotation based on the facing direction with all six directions.
+     * Assumes that the model is facing upwards when unrotated.
+     */
+    private void directionalUp(DeferredBlock<?> block, Function<BlockState, ModelFile> modelProvider, Property<?>... ignored)
+    {
+        getVariantBuilder(block.get())
+                .forAllStatesExcept(state -> {
+                    Direction dir = state.getValue(BlockStateProperties.FACING);
+                    return ConfiguredModel.builder()
+                            .modelFile(modelProvider.apply(state))
+                            .rotationX(dir == Direction.DOWN ? 180 : dir.getAxis().isHorizontal() ? 90 : 0)
+                            .rotationY(dir.getAxis().isVertical() ? 0 : ((int) dir.toYRot() + 180) % 360)
+                            .build();
+                }, ignored);
+    }
+
+    @SuppressWarnings("SameParameterValue")
+    private void directionalNorthWithItem(DeferredBlock<?> block, Function<ResourceLocation, ModelFile> modelProvider)
+    {
+        var model = modelProvider.apply(block.getId());
+        directionalNorth(block, $ -> model, MSProperties.MACHINE_TOGGLE, BlockStateProperties.POWERED, BlockStateProperties.POWER, BlockStateProperties.WATERLOGGED);
+        simpleBlockItem(block.get(), model);
+    }
+
+    /**
+     * Sets up a blockstate definition with rotation based on the facing direction with all six directions.
+     * Assumes that the model is facing northwards when unrotated.
+     */
+    private void directionalNorth(DeferredBlock<?> block, Function<BlockState, ModelFile> modelProvider, Property<?>... ignored)
+    {
+        getVariantBuilder(block.get())
+                .forAllStatesExcept(state -> {
+                    Direction dir = state.getValue(BlockStateProperties.FACING);
+                    return ConfiguredModel.builder()
+                            .modelFile(modelProvider.apply(state))
+                            .rotationX(dir == Direction.DOWN ? 90 : dir == Direction.UP ? 270 : 0)
+                            .rotationY(dir == Direction.DOWN ? 180 : dir == Direction.UP ? 0 : ((int) dir.toYRot() + 180) % 360)
+                            .build();
+                }, ignored);
+    }
+
+//    /**
+//     * While the standard directional block (with {@link MSBlockStateProvider#directionalUp(DeferredBlock, Function, Property[])}) has the down-facing state rotated 180 degrees along the y-axis,
+//     * blocks with this function are instead not rotated in both the up-facing state and the down-facing state.
+//     */
+    public void unflippedColumnWithItem(DeferredBlock<?> block, Function<ResourceLocation, ModelFile> modelProvider)
+    {
+        var model = modelProvider.apply(block.getId());
+        getVariantBuilder(block.get())
+                .forAllStatesExcept(state -> {
+                    Direction dir = state.getValue(BlockStateProperties.FACING);
+                    return ConfiguredModel.builder()
+                            .modelFile(model)
+                            .rotationX(dir.getAxis().isHorizontal() ? 90 : 0)
+                            .rotationY(dir.getAxis().isVertical() ? 0 : (((int) dir.toYRot()) + 180) % 360)
+                            .build();
+                }, BlockStateProperties.WATERLOGGED);
+        simpleBlockItem(block.get(), model);
+    }
+
+    void trimWithItem(DeferredBlock<?> block, Function<ResourceLocation, ModelFile> modelProvider, Function<ResourceLocation, ModelFile> flippedModelProvider)
+    {
+        var model = modelProvider.apply(block.getId());
+        var flippedModel = flippedModelProvider.apply(block.getId());
+        getVariantBuilder(block.get())
+                .forAllStates(state -> {
+                    Direction dir = state.getValue(BlockStateProperties.FACING);
+                    return ConfiguredModel.builder()
+                            .modelFile(dir == Direction.DOWN || dir == Direction.SOUTH || dir == Direction.WEST
+                                    ? flippedModel : model)
+                            .rotationX(dir.getAxis().isHorizontal() ? 90 : 0)
+                            .rotationY(dir.getAxis().isVertical() ? 0 : (((int) dir.toYRot()) + 180) % 360)
+                            .build();
+                });
+        simpleBlockItem(block.get(), model);
+    }
+
+    public void axisWithItem(DeferredBlock<?> block, Function<ResourceLocation, ModelFile> modelProvider)
+    {
+        var model = modelProvider.apply(block.getId());
+        axisBlock((RotatedPillarBlock) block.get(), model, model);
+        simpleBlockItem(block.get(), model);
+    }
+
+    public void stairsWithItem(Supplier<StairBlock> block, DeferredBlock<?> sourceBlock)
+    {
+        stairsWithItem(block, sourceBlock.getId().getPath(), texture(sourceBlock));
+    }
+
+    void stairsWithItem(Supplier<StairBlock> block, String baseName, ResourceLocation texture)
+    {
+        stairsWithItem(block, baseName, texture, texture, texture);
+    }
+
+    private void stairsWithItem(Supplier<StairBlock> block, String baseName, ResourceLocation side, ResourceLocation bottom, ResourceLocation top)
+    {
+        ModelFile stairs = models().stairs(baseName + "_stairs", side, bottom, top);
+        ModelFile stairsInner = models().stairsInner(baseName + "_inner_stairs", side, bottom, top);
+        ModelFile stairsOuter = models().stairsOuter(baseName + "_outer_stairs", side, bottom, top);
+        stairsBlock(block.get(), stairs, stairsInner, stairsOuter);
+        simpleBlockItem(block.get(), stairs);
+    }
+
+    public void slabWithItem(Supplier<SlabBlock> block, DeferredBlock<?> sourceBlock)
+    {
+        slabWithItem(block, sourceBlock.getId().getPath(), texture(sourceBlock));
+    }
+
+    public void slabWithItem(Supplier<SlabBlock> block, String baseName, ResourceLocation texture)
+    {
+        slabWithItem(block, baseName, texture, texture);
+    }
+
+    private void slabWithItem(Supplier<SlabBlock> block, String baseName, ResourceLocation side, ResourceLocation topBottom)
+    {
+        ModelFile slabBottom = models().slab(baseName + "_slab", side, topBottom, topBottom);
+        ModelFile slabTop = models().slabTop(baseName + "_slab_top", side, topBottom, topBottom);
+        ModelFile doubleSlab = models().getExistingFile(MINEBENT.id(baseName));
+        slabBlock(block.get(), slabBottom, slabTop, doubleSlab);
+        simpleBlockItem(block.get(), slabBottom);
+    }
+
+    void wallWithItem(Supplier<WallBlock> block, DeferredBlock<?> sourceBlock)
+    {
+        wallWithItem(block, sourceBlock.getId().getPath(), texture(sourceBlock));
+    }
+
+    public void wallWithItem(Supplier<WallBlock> block, String baseName, ResourceLocation texture)
+    {
+        wallBlock(block.get(), texture);
+
+        ModelFile wallInventory = models().wallInventory(baseName + "_wall_inventory", texture);
+        simpleBlockItem(block.get(), wallInventory);
     }
 
     public void fenceWithItem(Supplier<FenceBlock> block, DeferredBlock<?> sourceBlock)
@@ -476,11 +703,7 @@ public class BENTBlockstateProvider extends BlockStateProvider {
     {
         trapDoorWithItem(block, block.getId().getPath(), texture(block), renderType);
     }
-    public void pottedSaplingBlock(DeferredBlock<Block> block, Supplier<? extends Block> saplingBlock) {
-        simpleBlock(block.get(),
-                models().withExistingParent(block.getId().getPath(), "block/flower_pot_cross")
-                        .renderType("cutout").texture("plant", blockTexture(saplingBlock.get())));
-    }
+
     private void trapDoorWithItem(Supplier<TrapDoorBlock> block, String baseName, ResourceLocation texture, String renderType)
     {
         ModelFile trapDoorInventory = models().trapdoorBottom(baseName + "_bottom", texture);
@@ -488,22 +711,221 @@ public class BENTBlockstateProvider extends BlockStateProvider {
         trapdoorBlockWithRenderType(block.get(), texture, true, renderType);
         simpleBlockItem(block.get(), trapDoorInventory);
     }
+
+    public void buttonWithItem(Supplier<ButtonBlock> block, DeferredBlock<?> sourceBlock)
+    {
+        buttonWithItem(block, sourceBlock.getId().getPath(), texture(sourceBlock));
+    }
+
+    public void buttonWithItem(Supplier<ButtonBlock> block, String baseName, ResourceLocation texture)
+    {
+        ModelFile buttonInventory = models().buttonInventory(baseName + "_button_inventory", texture);
+        buttonBlock(block.get(), texture);
+        simpleBlockItem(block.get(), buttonInventory);
+    }
+
+    public void pressurePlateWithItem(Supplier<PressurePlateBlock> block, DeferredBlock<?> sourceBlock)
+    {
+        pressurePlateWithItem(block, sourceBlock.getId().getPath(), texture(sourceBlock));
+    }
+
+    public void pressurePlateWithItem(Supplier<PressurePlateBlock> block, String baseName, ResourceLocation texture)
+    {
+        ModelFile pressurePlateInventory = models().pressurePlate(baseName + "_pressure_plate", texture);
+        pressurePlateBlock(block.get(), texture);
+        simpleBlockItem(block.get(), pressurePlateInventory);
+    }
+
+    private void customLampWithItem(DeferredBlock<?> block)
+    {
+        customLampWithItem(block, block.getId().getPath(), texture(block));
+    }
+
+    public void pottedSaplingBlock(DeferredBlock<Block> block, Supplier<? extends Block> saplingBlock) {
+        simpleBlock(block.get(),
+                models().withExistingParent(block.getId().getPath(), "block/flower_pot_cross")
+                        .renderType("cutout").texture("plant", blockTexture(saplingBlock.get())));
+    }
+
+    private void customLampWithItem(Supplier<? extends Block> block, String baseName, ResourceLocation texture)
+    {
+        ModelFile lampOn = models().cubeAll(baseName + "_on", texture.withSuffix("_on"));
+        ModelFile lampOff = models().cubeAll(baseName + "_off", texture.withSuffix("_off"));
+
+        getVariantBuilder(block.get()).forAllStates(state -> {
+            if(state.getValue(CustomLampBlock.CLICKED))
+            {
+                return ConfiguredModel.builder().modelFile(lampOn).build();
+            } else
+            {
+                return ConfiguredModel.builder().modelFile(lampOff).build();
+            }
+        });
+
+        simpleBlockItem(block.get(), models().cubeAll(baseName + "_on",
+                ResourceLocation.fromNamespaceAndPath(MINEBENT.MODID, "block/" + baseName + "_on")));
+    }
+
+    private void powerVariableWithItem(DeferredBlock<?> block, ModelFile highPowerModel, ModelFile mediumPowerModel, ModelFile lowPowerModel, ModelFile unpoweredModel)
+    {
+        getVariantBuilder(block.get())
+                .forAllStates(state -> {
+                    int power = state.getValue(BlockStateProperties.POWER);
+                    ModelFile model;
+                    if(power > 10)
+                        model = highPowerModel;
+                    else if(power > 5)
+                        model = mediumPowerModel;
+                    else if(power > 0)
+                        model = lowPowerModel;
+                    else
+                        model = unpoweredModel;
+                    return ConfiguredModel.builder().modelFile(model).build();
+                });
+        simpleBlockItem(block.get(), unpoweredModel);
+    }
+
+    private ModelFile cakeModel(ResourceLocation id, int bites)
+    {
+        if(bites == 0)
+        {
+            return models().getBuilder(id.getPath() + "_uneaten")
+                    .texture("particle", texture(id.withSuffix("_side")))
+                    .texture("bottom", texture(id.withSuffix("_bottom")))
+                    .texture("top", texture(id.withSuffix("_top")))
+                    .texture("side", texture(id.withSuffix("_side")))
+                    .element()
+                    .from(1, 0, 1).to(15, 8, 15)
+                    .allFaces((direction, faceBuilder) -> {
+                        if(direction == Direction.UP)
+                            faceBuilder.texture("#top");
+                        else if(direction == Direction.DOWN)
+                            faceBuilder.texture("#bottom").cullface(Direction.DOWN);
+                        else
+                            faceBuilder.texture("#side");
+                    })
+                    .end();
+        } else
+        {
+            return models().getBuilder(id.getPath() + "_slice" + bites)
+                    .texture("particle", texture(id.withSuffix("_side")))
+                    .texture("bottom", texture(id.withSuffix("_bottom")))
+                    .texture("top", texture(id.withSuffix("_top")))
+                    .texture("side", texture(id.withSuffix("_side")))
+                    .texture("inside", texture(id.withSuffix("_inner")))
+                    .element()
+                    .from(1 + 2 * bites, 0, 1).to(15, 8, 15)
+                    .allFaces((direction, faceBuilder) -> {
+                        if(direction == Direction.UP)
+                            faceBuilder.texture("#top");
+                        else if(direction == Direction.DOWN)
+                            faceBuilder.texture("#bottom").cullface(Direction.DOWN);
+                        else if(direction == Direction.WEST)
+                            faceBuilder.texture("#inside");
+                        else
+                            faceBuilder.texture("#side");
+                    })
+                    .end();
+        }
+    }
+
+    private ModelFile cakeAltModel(ResourceLocation id, int bites)
+    {
+        if(bites == 0)
+        {
+            return models().getBuilder(id.getPath() + "_uneaten")
+                    .texture("particle", texture(id.withSuffix("_side")))
+                    .texture("bottom", texture(id.withSuffix("_bottom")))
+                    .texture("top", texture(id.withSuffix("_top")))
+                    .texture("side", texture(id.withSuffix("_side")))
+                    .texture("north", texture(id.withSuffix("_north")))
+                    .texture("south", texture(id.withSuffix("_south")))
+                    .texture("east", texture(id.withSuffix("_east")))
+                    .texture("west", texture(id.withSuffix("_west")))
+                    .element()
+                    .from(1, 0, 1).to(15, 8, 15)
+                    .allFaces((direction, faceBuilder) -> {
+                        if(direction == Direction.UP) faceBuilder.texture("#top");
+                        else if(direction == Direction.DOWN) faceBuilder.texture("#bottom").cullface(Direction.DOWN);
+                        else if(direction == Direction.NORTH) faceBuilder.texture("#north");
+                        else if(direction == Direction.SOUTH) faceBuilder.texture("#south");
+                        else if(direction == Direction.EAST) faceBuilder.texture("#east");
+                        else if(direction == Direction.WEST) faceBuilder.texture("#west");
+                        else
+                            faceBuilder.texture("#side");
+                    })
+                    .end();
+        } else
+        {
+            return models().getBuilder(id.getPath() + "_slice" + bites)
+                    .texture("particle", texture(id.withSuffix("_side")))
+                    .texture("bottom", texture(id.withSuffix("_bottom")))
+                    .texture("top", texture(id.withSuffix("_top")))
+                    .texture("north", texture(id.withSuffix("_north")))
+                    .texture("south", texture(id.withSuffix("_south")))
+                    .texture("east", texture(id.withSuffix("_east")))
+                    .texture("side", texture(id.withSuffix("_side")))
+                    .texture("inside", texture(id.withSuffix("_inner")))
+                    .element()
+                    .from(1 + 2 * bites, 0, 1).to(15, 8, 15)
+                    .allFaces((direction, faceBuilder) -> {
+                        if(direction == Direction.UP) faceBuilder.texture("#top");
+                        else if(direction == Direction.DOWN) faceBuilder.texture("#bottom").cullface(Direction.DOWN);
+                        else if(direction == Direction.NORTH) faceBuilder.texture("#north");
+                        else if(direction == Direction.SOUTH) faceBuilder.texture("#south");
+                        else if(direction == Direction.EAST) faceBuilder.texture("#east");
+                        else if(direction == Direction.WEST) faceBuilder.texture("#inside");
+                        else faceBuilder.texture("#side");
+                    })
+                    .end();
+        }
+    }
+
+    private void cake(DeferredBlock<?> block)
+    {
+        ResourceLocation id = block.getId();
+        getVariantBuilder(block.get()).forAllStates(state -> {
+            int bites = state.getValue(CakeBlock.BITES);
+            return ConfiguredModel.builder().modelFile(cakeModel(id, bites)).build();
+        });
+    }
+
+    private void cakeAlt(DeferredBlock<?> block)
+    {
+        ResourceLocation id = block.getId();
+        getVariantBuilder(block.get()).forAllStates(state -> {
+            int bites = state.getValue(CakeBlock.BITES);
+            return ConfiguredModel.builder().modelFile(cakeAltModel(id, bites)).build();
+        });
+    }
+
+    private void computerBlockWithExistingModels(DeferredBlock<?> block)
+    {
+        computerBlock(block,
+                existing(block.getId().withSuffix("_off")),
+                existing(block.getId().withSuffix("_on")),
+                existing(block.getId().withSuffix("_game_loaded")),
+                existing(block.getId().withSuffix("_bsod")));
+    }
+
+    private void computerBlock(DeferredBlock<?> block, ModelFile off, ModelFile on, ModelFile gameLoaded, ModelFile bsod)
+    {
+        horizontal(block, state -> switch(state.getValue(ComputerBlock.STATE))
+        {
+            case OFF -> off;
+            case ON -> on;
+            case GAME_LOADED -> gameLoaded;
+            case BROKEN -> bsod;
+        });
+    }
+
     public void flatItem(DeferredItem<?> item, Function<ResourceLocation, ResourceLocation> textureProvider)
     {
         itemModels().withExistingParent(item.getId().getPath(),
                 ResourceLocation.withDefaultNamespace("item/generated")).texture("layer0",
                 textureProvider.apply(item.getId()));
     }
-    public static ResourceLocation itemTexture(ResourceLocation id)
-    {
-        return id.withPrefix(ModelProvider.ITEM_FOLDER + "/");
-    }
-    public void axisWithItem(DeferredBlock<?> block, Function<ResourceLocation, ModelFile> modelProvider)
-    {
-        var model = modelProvider.apply(block.getId());
-        axisBlock((RotatedPillarBlock) block.get(), model, model);
-        simpleBlockItem(block.get(), model);
-    }
+
     public static ResourceLocation texture(DeferredBlock<?> block)
     {
         return texture(block.getId());
@@ -518,10 +940,16 @@ public class BENTBlockstateProvider extends BlockStateProvider {
     {
         return ResourceLocation.fromNamespaceAndPath(MINEBENT.MODID, ModelProvider.BLOCK_FOLDER + "/" + path);
     }
-    public String getPath() {
-        return this.path;
+
+    public static ResourceLocation itemTexture(ResourceLocation id)
+    {
+        return id.withPrefix(ModelProvider.ITEM_FOLDER + "/");
     }
-    @SuppressWarnings("SameParameterValue")
+
+    public static ResourceLocation vanillaTexture(String path)
+    {
+        return ResourceLocation.withDefaultNamespace(ModelProvider.BLOCK_FOLDER + "/" + path);
+    }
 
     public static ResourceLocation id(String path)
     {

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "minebent:block/rainbow_sandstone_slab"
+    },
+    "type=double": {
+      "model": "minebent:block/rainbow_sandstone"
+    },
+    "type=top": {
+      "model": "minebent:block/rainbow_sandstone_slab_top"
+    }
+  }
+}

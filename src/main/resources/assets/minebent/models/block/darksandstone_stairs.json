@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "minebent:block/darksandstone_bottom",
+    "side": "minebent:block/darksandstone",
+    "top": "minebent:block/darksandstone_top"
+  }
+}
