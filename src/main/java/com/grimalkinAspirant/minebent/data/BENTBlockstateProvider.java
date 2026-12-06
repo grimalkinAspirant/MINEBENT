@@ -241,16 +241,16 @@ public class BENTBlockstateProvider extends BlockStateProvider {
         slabWithItem(VERTICAL_RED_STONE_BRICK_SLAB, VERTICAL_RED_STONE_BRICKS);
         wallWithItem(VERTICAL_RED_STONE_BRICK_WALL, VERTICAL_RED_STONE_BRICKS);
 
-        // Known problem with the frog brick trims
-        trimWithItem(RED_STONE_BRICK_TRIM,
-                id -> models().cubeColumn(
-                        id.getPath(),
-                        texture(id),
-                        texture("red_stone_bricks")),
-                id -> models().cubeColumn(
-                        id.withSuffix("_flipped").getPath(),
-                        texture(id.withSuffix("_flipped")),
-                        texture("red_stone_bricks")));
+        logBlock(RED_STONE_BRICK_TRIM.get());
+//        trimWithItem(RED_STONE_BRICK_TRIM,
+//                id -> models().cubeColumn(
+//                        id.getPath(),
+//                        texture(id),
+//                        texture("red_stone_bricks")),
+//                id -> models().cubeColumn(
+//                        id.withSuffix("_flipped").getPath(),
+//                        texture(id.withSuffix("_flipped")),
+//                        texture("red_stone_bricks")));
 
         simpleHorizontalWithItem(RED_STONE_BRICK_EMBEDDED_LADDER,
                 id -> models().getExistingFile(id));
@@ -294,15 +294,16 @@ public class BENTBlockstateProvider extends BlockStateProvider {
         slabWithItem(VERTICAL_BLUE_STONE_BRICK_SLAB, VERTICAL_BLUE_STONE_BRICKS);
         wallWithItem(VERTICAL_BLUE_STONE_BRICK_WALL, VERTICAL_BLUE_STONE_BRICKS);
 
-        trimWithItem(BLUE_STONE_BRICK_TRIM,
-                id -> models().cubeColumn(
-                        id.getPath(),
-                        texture(id),
-                        texture("blue_stone_bricks")),
-                id -> models().cubeColumn(
-                        id.withSuffix("_flipped").getPath(),
-                        texture(id.withSuffix("_flipped")),
-                        texture("blue_stone_bricks")));
+        logBlock(BLUE_STONE_BRICK_TRIM.get());
+//        trimWithItem(BLUE_STONE_BRICK_TRIM,
+//                id -> models().cubeColumn(
+//                        id.getPath(),
+//                        texture(id),
+//                        texture("blue_stone_bricks")),
+//                id -> models().cubeColumn(
+//                        id.withSuffix("_flipped").getPath(),
+//                        texture(id.withSuffix("_flipped")),
+//                        texture("blue_stone_bricks")));
 
         simpleBlock(BLUE_STONE_BRICK_IGUANA_LEFT.get());
         simpleBlock(BLUE_STONE_BRICK_IGUANA_RIGHT.get());
