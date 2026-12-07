@@ -88,8 +88,6 @@ public class BENTBlockstateProvider extends BlockStateProvider {
         logBlock(TROLLSLATE.get());
         stairsWithItem(TROLLSLATE_STAIRS, TROLLSLATE);
         slabWithItem(TROLLSLATE_SLAB, TROLLSLATE);
-        buttonWithItem(TROLLSLATE_BUTTON, TROLLSLATE);
-        pressurePlateWithItem(TROLLSLATE_PRESSURE_PLATE, TROLLSLATE);
 
         simpleBlock(POLISHED_TROLLSLATE.get());
         stairsWithItem(POLISHED_TROLLSLATE_STAIRS, POLISHED_TROLLSLATE);

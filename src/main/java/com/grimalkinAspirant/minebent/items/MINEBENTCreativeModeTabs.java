@@ -147,8 +147,6 @@ public class MINEBENTCreativeModeTabs {
                          output.accept(MINEBENTItems.TROLLSLATE);
                          output.accept(MINEBENTItems.TROLLSLATE_STAIRS);
                          output.accept(MINEBENTItems.TROLLSLATE_SLAB);
-                         output.accept(MINEBENTItems.TROLLSLATE_BUTTON);
-                         output.accept(MINEBENTItems.TROLLSLATE_PRESSURE_PLATE);
                          output.accept(MINEBENTItems.POLISHED_TROLLSLATE);
                          output.accept(MINEBENTItems.POLISHED_TROLLSLATE_STAIRS);
                          output.accept(MINEBENTItems.POLISHED_TROLLSLATE_SLAB);

@@ -62,8 +62,6 @@ public class MINEBENTBlocks {
     public static final DeferredBlock<RotatedPillarBlock> TROLLSLATE = BLOCKS.register("trollslate", () -> new RotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.STONE)));
     public static final DeferredBlock<StairBlock> TROLLSLATE_STAIRS = BLOCKS.register("trollslate_stairs", () -> new StairBlock(TROLLSLATE.get().defaultBlockState(), ofFullCopy(TROLLSLATE.get())));
     public static final DeferredBlock<SlabBlock> TROLLSLATE_SLAB = BLOCKS.register("trollslate_slab", () -> new SlabBlock(ofFullCopy(TROLLSLATE.get())));
-    public static final DeferredBlock<ButtonBlock> TROLLSLATE_BUTTON = BLOCKS.register("trollslate_button", () -> new ButtonBlock(BlockSetType.STONE, 10, ofFullCopy(TROLLSLATE.get()).noCollission()));
-    public static final DeferredBlock<PressurePlateBlock> TROLLSLATE_PRESSURE_PLATE = BLOCKS.register("trollslate_pressure_plate", () -> new PressurePlateBlock(BlockSetType.STONE, ofFullCopy(TROLLSLATE.get())));
 
     public static final DeferredBlock<Block> POLISHED_TROLLSLATE = BLOCKS.registerSimpleBlock("polished_trollslate", BlockBehaviour.Properties.of().mapColor(MapColor.STONE));
     public static final DeferredBlock<StairBlock> POLISHED_TROLLSLATE_STAIRS = BLOCKS.register("polished_trollslate_stairs", () -> new StairBlock(POLISHED_TROLLSLATE.get().defaultBlockState(), ofFullCopy(POLISHED_TROLLSLATE.get())));

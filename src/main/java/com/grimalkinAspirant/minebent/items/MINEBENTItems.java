@@ -266,8 +266,6 @@ public class MINEBENTItems {
     public static final DeferredItem<BlockItem> TROLLSLATE = registerBlockItem(MINEBENTBlocks.TROLLSLATE);
     public static final DeferredItem<BlockItem> TROLLSLATE_STAIRS = registerBlockItem(MINEBENTBlocks.TROLLSLATE_STAIRS);
     public static final DeferredItem<BlockItem> TROLLSLATE_SLAB = registerBlockItem(MINEBENTBlocks.TROLLSLATE_SLAB);
-    public static final DeferredItem<BlockItem> TROLLSLATE_BUTTON = registerBlockItem(MINEBENTBlocks.TROLLSLATE_BUTTON);
-    public static final DeferredItem<BlockItem> TROLLSLATE_PRESSURE_PLATE = registerBlockItem(MINEBENTBlocks.TROLLSLATE_PRESSURE_PLATE);
     public static final DeferredItem<BlockItem> POLISHED_TROLLSLATE = registerBlockItem(MINEBENTBlocks.POLISHED_TROLLSLATE);
     public static final DeferredItem<BlockItem> POLISHED_TROLLSLATE_STAIRS = registerBlockItem(MINEBENTBlocks.POLISHED_TROLLSLATE_STAIRS);
     public static final DeferredItem<BlockItem> POLISHED_TROLLSLATE_SLAB = registerBlockItem(MINEBENTBlocks.POLISHED_TROLLSLATE_SLAB);

@@ -96,6 +96,8 @@ public class MINEBENTEnUsLanguageProvider extends MinestuckLanguageProvider
         addItem(MINEBENTItems.SIX_KARAT_LIPSTICK, "Sawdust Lipstick");
         addItem(MINEBENTItems.GOLD_CANE, "Gold Cane");
         addItem(MINEBENTItems.GOLD_CLUB, "Gold Club");
+        addItem(MINEBENTItems.COPPER_CLAWS_DRAWN, "Copper Claws");
+        addItem(MINEBENTItems.COPPER_CLAWS_SHEATHED, "Copper Claws");
         addItem(MINEBENTItems.DIAMOND_LANCE, "Diamond Lance");
         addItem(MINEBENTItems.DIAMOND_SICKLE, "Diamond Sickle");
         addItem(MSItems.ACTION_CLAWS_DRAWN, "Diamond Claws");
@@ -136,8 +138,10 @@ public class MINEBENTEnUsLanguageProvider extends MinestuckLanguageProvider
         addBlock(MINEBENTBlocks.TROLLSLATE, "Trollslate");
         addBlock(MINEBENTBlocks.TROLLSLATE_STAIRS, "Trollslate Stairs");
         addBlock(MINEBENTBlocks.TROLLSLATE_SLAB, "Trollslate Slab");
-        addBlock(MINEBENTBlocks.TROLLSLATE_BUTTON, "Trollslate Button");
-        addBlock(MINEBENTBlocks.TROLLSLATE_PRESSURE_PLATE, "Trollslate Pressure Plate");
+        addBlock(MINEBENTBlocks.POLISHED_TROLLSLATE, "Polished Trollslate");
+        addBlock(MINEBENTBlocks.POLISHED_TROLLSLATE_SLAB, "Polished Trollslate Slab");
+        addBlock(MINEBENTBlocks.POLISHED_TROLLSLATE_WALL, "Polished Trollslate Wall");
+        addBlock(MINEBENTBlocks.POLISHED_TROLLSLATE_STAIRS, "Polished Trollslate Stairs");
         addBlock(MINEBENTBlocks.COBBLED_TROLLSLATE, "Cobbled Trollslate");
         addBlock(MINEBENTBlocks.COBBLED_TROLLSLATE_STAIRS, "Cobbled Trollslate Stairs");
         addBlock(MINEBENTBlocks.COBBLED_TROLLSLATE_SLAB, "Cobbled Trollslate Slab");
@@ -204,6 +208,29 @@ public class MINEBENTEnUsLanguageProvider extends MinestuckLanguageProvider
 		addBlock(MINEBENTBlocks.BROODSTONE_BRICK_STAIRS, "Broodstone Brick Stairs");
 		addBlock(MINEBENTBlocks.BROODSTONE_BRICK_SLAB, "Broodstone Brick Slab");
 		addBlock(MINEBENTBlocks.BROODSTONE_BRICK_WALL, "Broodstone Brick Wall");
+
+        addBlock(MINEBENTBlocks.RAINBOW_SAND, "Rainbow Sand");
+        addBlock(MINEBENTBlocks.RAINBOW_SANDSTONE, "Rainbow Sandstone");
+        addBlock(MINEBENTBlocks.RAINBOW_SANDSTONE_SLAB, "Rainbow Sandstone Slab");
+        addBlock(MINEBENTBlocks.RAINBOW_SANDSTONE_WALL, "Rainbow Sandstone Wall");
+        addBlock(MINEBENTBlocks.RAINBOW_SANDSTONE_STAIRS, "Rainbow Sandstone Stairs");
+        addBlock(MINEBENTBlocks.CUT_RAINBOW_SANDSTONE, "Cut Rainbow Sandstone");
+        addBlock(MINEBENTBlocks.CHISELED_RAINBOW_SANDSTONE, "Chiseled Rainbow Sandstone");
+        addBlock(MINEBENTBlocks.CUT_RAINBOW_SANDSTONE_SLAB, "Cut Rainbow Sandstone Slab");
+        addBlock(MINEBENTBlocks.SMOOTH_RAINBOW_SANDSTONE, "Smooth Rainbow Sandstone");
+        addBlock(MINEBENTBlocks.SMOOTH_RAINBOW_SANDSTONE_SLAB, "Smooth Rainbow Sandstone Slab");
+        addBlock(MINEBENTBlocks.SMOOTH_RAINBOW_SANDSTONE_STAIRS, "Smooth Rainbow Sandstone Stairs");
+        addBlock(MINEBENTBlocks.DARKSAND, "Darksand");
+        addBlock(MINEBENTBlocks.DARKSANDSTONE, "Darksandstone");
+        addBlock(MINEBENTBlocks.DARKSANDSTONE_SLAB, "Darksandstone Slab");
+        addBlock(MINEBENTBlocks.DARKSANDSTONE_STAIRS, "Darksandstone Stairs");
+        addBlock(MINEBENTBlocks.DARKSANDSTONE_WALL, "Darksandstone Wall");
+        addBlock(MINEBENTBlocks.CHISELED_DARKSANDSTONE, "Chiseled Darksandstone");
+        addBlock(MINEBENTBlocks.CUT_DARKSANDSTONE, "Cut Darksandstone");
+        addBlock(MINEBENTBlocks.CUT_DARKSANDSTONE_SLAB, "Cut Darksandstone Slab");
+        addBlock(MINEBENTBlocks.SMOOTH_DARKSANDSTONE, "Smooth Darksandstone");
+        addBlock(MINEBENTBlocks.SMOOTH_DARKSANDSTONE_SLAB, "Smooth Darksandstone Slab");
+        addBlock(MINEBENTBlocks.SMOOTH_DARKSANDSTONE_STAIRS, "Smooth Darksandstone Stairs");
 
         addBlock(MINEBENTBlocks.RED_STONE, "Red Stone");
         addBlock(MINEBENTBlocks.RED_STONE_WALL, "Red Stone Wall");

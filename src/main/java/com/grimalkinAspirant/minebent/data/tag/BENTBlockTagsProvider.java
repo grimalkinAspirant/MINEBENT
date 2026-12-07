@@ -296,7 +296,7 @@ public final class BENTBlockTagsProvider extends BlockTagsProvider
 //		tag(FENCES).add(relevantBlocks(block -> block instanceof FenceBlock));
 //		tag(WOODEN_FENCES).add(PERFECTLY_GENERIC_FENCE.get());
 //		tag(FENCE_GATES).add(relevantBlocks(block -> block instanceof FenceGateBlock));
-		tag(PRESSURE_PLATES).add(TROLLSLATE_PRESSURE_PLATE.get(), TROLLSTONE_PRESSURE_PLATE.get(), BLUE_STONE_PRESSURE_PLATE.get(), RED_STONE_PRESSURE_PLATE.get());
+		tag(PRESSURE_PLATES).add(relevantBlocks(block -> block instanceof PressurePlateBlock));
 //		tag(WOODEN_DOORS).add(CARVED_DOOR.get());
 //		tag(DOORS).add(relevantBlocks(block -> block instanceof DoorBlock));
 //		tag(WOODEN_TRAPDOORS).add(CARVED_TRAPDOOR.get());
